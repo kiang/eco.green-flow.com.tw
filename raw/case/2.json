@@ -1,0 +1,42 @@
+{
+    "id": 2,
+    "no": 2,
+    "company": {
+        "unfNo": "29162550",
+        "name": "裕電能源股份有限公司",
+        "addr": "新北市新店區中興路3段3號2樓",
+        "prn": "闕源龍"
+    },
+    "name": "通霄鎮大坪頂段323地號(重劃後水尾段685地號)太陽光電案場",
+    "addr": "新北市新店區中興路3段3號2樓",
+    "eqpm_kind": "TS60-6M3-300W",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.3,
+    "eqpm_num": 4540,
+    "eqpm_cap_tot": 1362,
+    "township": "通霄鎮",
+    "inCity": false,
+    "existedBio": true,
+    "f_land_nbr": "通霄鎮大坪頂段323地號(重劃後水尾段685地號)",
+    "land_area": "15344",
+    "use_part": "山坡地保育區",
+    "appl_use_area": "15344",
+    "land_user_ct": "特定目的事業用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "2-營運中",
+    "position": {
+        "x": 24.443249,
+        "y": 120.705575,
+        "coordinates": [
+            24.443249,
+            120.705575
+        ],
+        "type": "Point"
+    },
+    "waterId": "6222e5adb2c6f0392dca5306",
+    "visitPhotos": [],
+    "plans": [
+        "62209ba0b2c6f0392dc9aa06"
+    ],
+    "attachments": []
+}

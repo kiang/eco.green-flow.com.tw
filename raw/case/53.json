@@ -1,0 +1,42 @@
+{
+    "id": 53,
+    "no": 52,
+    "company": {
+        "unfNo": "50794309",
+        "name": "太頂綠能股份有限公司",
+        "addr": "臺北市信義區忠孝東路5段508號11樓之3",
+        "prn": "Phuan Ling Fong"
+    },
+    "name": "頭屋鄉二岡坪段二岡坪小段397、397-1地號太陽光電案場",
+    "addr": "382H Pasir Panjan Road、Juluca、Singapore(117436)",
+    "eqpm_kind": "CS3W-450MB-AG",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.45,
+    "eqpm_num": 1225,
+    "eqpm_cap_tot": 551.25,
+    "township": "頭屋鄉",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "頭屋鄉二岡坪段二岡坪小段397、397-1地號",
+    "land_area": "5155.00",
+    "use_part": "6-山坡地保育區",
+    "appl_use_area": "5155.00",
+    "land_user_ct": "19-特定目的事業用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "1-施工中",
+    "position": {
+        "x": 24.56247,
+        "y": 120.84683,
+        "coordinates": [
+            24.56247,
+            120.84683
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "627314bdb9e803672bc6a76c",
+        "657bf2ac5a7d8d0c4d2b4bc4"
+    ],
+    "attachments": []
+}

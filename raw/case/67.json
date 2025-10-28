@@ -1,0 +1,42 @@
+{
+    "id": 67,
+    "no": 66,
+    "company": {
+        "unfNo": "05072925",
+        "name": "中租迪和股份有限公司",
+        "addr": "台北市內湖區362號6-8樓",
+        "prn": "陳鳳龍"
+    },
+    "name": "南庄鄉南興段865-1地號太陽光電案場",
+    "addr": "台北市內湖區港墘里20鄰瑞光路362號",
+    "eqpm_kind": "Sun Bravo-PM060MW6",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.35,
+    "eqpm_num": 1368,
+    "eqpm_cap_tot": 478.8,
+    "township": "南庄鄉",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "南庄鄉南興段865-1地號",
+    "land_area": "4114.27",
+    "use_part": "2-一般農業區",
+    "appl_use_area": "4114.27",
+    "land_user_ct": "5-農牧用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "1-施工中",
+    "position": {
+        "x": 24.6353,
+        "y": 120.96252,
+        "coordinates": [
+            24.6353,
+            120.96252
+        ],
+        "type": "Point"
+    },
+    "waterId": "63a3a711bccccc1c94af6f1a",
+    "visitPhotos": [],
+    "plans": [
+        "635a19fa3aad3215b59cfe42"
+    ],
+    "attachments": []
+}

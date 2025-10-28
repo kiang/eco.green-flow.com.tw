@@ -1,0 +1,41 @@
+{
+    "id": 8,
+    "no": 8,
+    "company": {
+        "unfNo": "05072925",
+        "name": "中租迪和股份有限公司",
+        "addr": "台北市內湖區瑞光路362號6樓",
+        "prn": "陳鳳龍"
+    },
+    "name": "通霄鎮通灣段817、818、831、832地號太陽光電案場",
+    "addr": "台北市內湖區港墘里20鄰瑞光路362號",
+    "eqpm_kind": "XS60CB-310",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.31,
+    "eqpm_num": 2650,
+    "eqpm_cap_tot": 821.5,
+    "township": "通霄鎮",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "通霄鎮通灣段817、818、831、832地號",
+    "land_area": "7896.37",
+    "use_part": "一般農業區",
+    "appl_use_area": "7896.37",
+    "land_user_ct": "特定目的事業用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "2-營運中",
+    "position": {
+        "x": 24.517304,
+        "y": 120.688222,
+        "coordinates": [
+            24.517304,
+            120.688222
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "62209c3fb2c6f0392dc9ad78"
+    ],
+    "attachments": []
+}

@@ -1,0 +1,39 @@
+{
+    "id": 72,
+    "no": 71,
+    "company": {
+        "unfNo": "50960572",
+        "name": "東信創新能源有限公司",
+        "addr": "臺北市信義區松仁路89號12樓之4",
+        "prn": "羅惠真"
+    },
+    "name": "頭份市六合段1757-2地號太陽光電案場",
+    "addr": "臺北市信義區松仁路89號12樓之4",
+    "eqpm_kind": "URE D2K340H7A",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.34,
+    "eqpm_num": 1090,
+    "eqpm_cap_tot": 370.6,
+    "township": "頭份市",
+    "inCity": true,
+    "existedBio": false,
+    "f_land_nbr": "頭份市六合段1757-2地號",
+    "land_area": "3000",
+    "appl_use_area": "3000",
+    "land_attr": "2-租用",
+    "curr_sttn": "2-營運中",
+    "position": {
+        "x": 24.68344,
+        "y": 120.92434,
+        "coordinates": [
+            24.68344,
+            120.92434
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "6379eab01cc2653cbdeec558"
+    ],
+    "attachments": []
+}

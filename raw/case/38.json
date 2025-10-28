@@ -1,0 +1,45 @@
+{
+    "id": 38,
+    "no": 38,
+    "company": {
+        "unfNo": "69425713",
+        "name": "普登銅鑼太陽能企業股份有限公司",
+        "addr": "新北市汐止區大同路一段239號9樓之6",
+        "prn": "鍾智友"
+    },
+    "name": "後龍鎮苦苓腳段40、40-5、40-11、40-13、40-14、41、44-1、94-122、94-123地號太陽光電案場",
+    "addr": "新北市汐止區大同路一段239號9樓之6",
+    "eqpm_kind": "TSM-DEG19C.20",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.545,
+    "eqpm_num": 2993,
+    "eqpm_cap_tot": 1598.485,
+    "township": "後龍鎮",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "後龍鎮苦苓腳段40、40-5、40-11、40-13、40-14、41、44-1、94-122、94-123地號",
+    "land_area": "16618.6",
+    "use_part": "2-一般農業區",
+    "appl_use_area": "16618.6",
+    "land_user_ct": "19-特定目的事業用地",
+    "land_attr": "1-自用",
+    "curr_sttn": "2-營運中",
+    "position": {
+        "x": 24.642475,
+        "y": 120.822903,
+        "coordinates": [
+            24.642475,
+            120.822903
+        ],
+        "type": "Point"
+    },
+    "waterId": "6222ecefb2c6f0392dca5c54",
+    "visitPhotos": [],
+    "plans": [
+        "6220a18db2c6f0392dc9be0d",
+        "63980be249415e6f487ae0e0"
+    ],
+    "attachments": [
+        "6772445a5a79b83cf7f3d8be"
+    ]
+}

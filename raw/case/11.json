@@ -1,0 +1,43 @@
+{
+    "id": 11,
+    "no": 11,
+    "company": {
+        "unfNo": "83432172",
+        "name": "環台光電股份有限公司",
+        "addr": "台中市大肚區王田里沙田路一段320巷50號",
+        "prn": "李韋德"
+    },
+    "name": "西湖鄉高埔段920-4地號太陽光電案場\n",
+    "addr": "台中市大肚區王田里沙田路一段320巷50號",
+    "eqpm_kind": "URE-D7M325H7A",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.325,
+    "eqpm_num": 5552,
+    "eqpm_cap_tot": 1804.4,
+    "township": "西湖鄉",
+    "inCity": false,
+    "existedBio": true,
+    "f_land_nbr": "西湖鄉高埔段920-4地號",
+    "land_area": "18993",
+    "use_part": "山坡地保育區",
+    "appl_use_area": "18993",
+    "land_user_ct": "特定目的事業用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "2-營運中",
+    "position": {
+        "x": 24.514243,
+        "y": 120.752988,
+        "coordinates": [
+            24.514243,
+            120.752988
+        ],
+        "type": "Point"
+    },
+    "waterId": "6222e724b2c6f0392dca568a",
+    "visitPhotos": [],
+    "plans": [
+        "62209c94b2c6f0392dc9af0e",
+        "64265251c304937a75fca044"
+    ],
+    "attachments": []
+}

@@ -1,0 +1,47 @@
+{
+    "id": 39,
+    "no": 39,
+    "company": {
+        "unfNo": "24710683",
+        "name": "普晴科技實業有限公司",
+        "addr": "桃園市龜山區復興二路75巷51號",
+        "prn": "鍾智中"
+    },
+    "name": "三義鄉雙草湖段12-1地號(重劃後：新雙湖段132地號)太陽光電案場",
+    "addr": "桃園市龜山區復興二路75巷51號",
+    "eqpm_kind": "GINTUNG GTEC-340G3S6A",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.34,
+    "eqpm_num": 1470,
+    "eqpm_cap_tot": 499.8,
+    "township": "三義鄉",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "三義鄉雙草湖段12-1地號(重劃後：三義鄉新雙湖段132地號）",
+    "land_area": "5122",
+    "use_part": "6-山坡地保育區",
+    "appl_use_area": "5122",
+    "land_user_ct": "19-特定目的事業用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "2-營運中",
+    "position": {
+        "x": 24.432689,
+        "y": 120.774176,
+        "coordinates": [
+            24.432689,
+            120.774176
+        ],
+        "type": "Point"
+    },
+    "visitPdf": "62209ab4b2c6f0392dc9a99a",
+    "visitPhotos": [
+        "62215af2b2c6f0392dc9ffe0",
+        "62215af2b2c6f0392dc9fff6",
+        "62215af3b2c6f0392dca000c",
+        "62215af4b2c6f0392dca0026"
+    ],
+    "plans": [
+        "6220a1adb2c6f0392dc9bec4"
+    ],
+    "attachments": []
+}

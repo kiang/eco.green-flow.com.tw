@@ -1,0 +1,50 @@
+{
+    "id": 30,
+    "no": 30,
+    "company": {
+        "unfNo": "05072925",
+        "name": "中租迪和股份有限公司",
+        "addr": "臺北市內湖區瑞光路362號8樓至12樓",
+        "prn": "陳鳳龍"
+    },
+    "name": "銅鑼鄉東田洋段596、596-14、596-15、596-16、596-17地號太陽光電案場",
+    "addr": "台北市內湖區港墘里20鄰瑞光路362號",
+    "eqpm_kind": "Canadian CS3U-385MS",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.385,
+    "eqpm_num": 5193,
+    "eqpm_cap_tot": 1999.305,
+    "township": "銅鑼鄉",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "銅鑼鄉東田洋段596、596-14、596-15、596-16、596-17地號",
+    "land_area": "19260.07",
+    "use_part": "山坡地保育區",
+    "appl_use_area": "19260.07",
+    "land_user_ct": "特定目的事業用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "1-施工中",
+    "remark": "",
+    "position": {
+        "x": 24.476792,
+        "y": 120.789944,
+        "coordinates": [
+            24.476792,
+            120.789944
+        ],
+        "type": "Point"
+    },
+    "waterId": "62afd784718da35015f8b968",
+    "visitPdf": "62209a34b2c6f0392dc9a912",
+    "visitPhotos": [
+        "62b3c771718da35015f8c2b6",
+        "62b3c771718da35015f8c2c6",
+        "62b3c772718da35015f8c2e2"
+    ],
+    "plans": [
+        "62209f98b2c6f0392dc9b775"
+    ],
+    "attachments": [
+        "62b40257718da35015f8c3f8"
+    ]
+}

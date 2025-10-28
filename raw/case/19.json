@@ -1,0 +1,55 @@
+{
+    "id": 19,
+    "no": 19,
+    "company": {
+        "unfNo": "61874309",
+        "name": "存量能源有限公司",
+        "addr": "台中市西屯區朝富路213號24樓之7",
+        "prn": "張三河"
+    },
+    "name": "公館鄉福東段233(重測前福基段339)地號太陽光電案場",
+    "addr": "台北市松山區精忠里16鄰民生東路四段97巷1弄12號四樓",
+    "eqpm_kind": "URE-D7M330H7A",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.33,
+    "eqpm_num": 1424,
+    "eqpm_cap_tot": 469.92,
+    "township": "公館鄉",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "公館鄉福東段233地號",
+    "land_area": "3983.61",
+    "use_part": "山坡地保育區",
+    "appl_use_area": "3983.61",
+    "land_user_ct": "特定目的事業用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "2-營運中",
+    "position": {
+        "x": 24.467502,
+        "y": 120.835977,
+        "coordinates": [
+            24.467502,
+            120.835977
+        ],
+        "type": "Point"
+    },
+    "waterId": "6222e88bb2c6f0392dca5b63",
+    "visitPdf": "63b7932fdd15ae48674b4450",
+    "visitPhotos": [
+        "622098f4b2c6f0392dc9a83f",
+        "6220992db2c6f0392dc9a851",
+        "6220992eb2c6f0392dc9a86a",
+        "63b79300dd15ae48674b43fa",
+        "63b79300dd15ae48674b440a",
+        "63b79301dd15ae48674b441c",
+        "63b79301dd15ae48674b442f",
+        "63b79301dd15ae48674b443f"
+    ],
+    "plans": [
+        "62209d59b2c6f0392dc9b40c",
+        "657bf22f5a7d8d0c4d2b4a6a"
+    ],
+    "attachments": [
+        "63b789a8dd15ae48674b43d4"
+    ]
+}

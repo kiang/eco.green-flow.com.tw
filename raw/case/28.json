@@ -1,0 +1,42 @@
+{
+    "id": 28,
+    "no": 28,
+    "company": {
+        "unfNo": "50960572",
+        "name": "東信創新能源有限公司",
+        "addr": "屏東縣屏東市清寧街227號",
+        "prn": "羅惠真"
+    },
+    "name": "頭份市觀音段301、320、320-1地號太陽光電案場",
+    "addr": "臺北市信義區松仁路89號12樓之4",
+    "eqpm_kind": "URE-D2K340H7A",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.34,
+    "eqpm_num": 2563,
+    "eqpm_cap_tot": 871.42,
+    "township": "頭份市",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "頭份市觀音段301、320、320-1地號",
+    "land_area": "7795.81",
+    "use_part": "6-山坡地保育區",
+    "appl_use_area": "7795.81",
+    "land_user_ct": "19-特定目的事業用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "2-營運中",
+    "position": {
+        "x": 24.702678,
+        "y": 120.94197,
+        "coordinates": [
+            24.702678,
+            120.94197
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "62b40198718da35015f8c337",
+        "687de660170f4d5ffccd6968"
+    ],
+    "attachments": []
+}

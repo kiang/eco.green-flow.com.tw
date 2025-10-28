@@ -1,0 +1,44 @@
+{
+    "id": 51,
+    "no": 51,
+    "company": {
+        "unfNo": "45891858",
+        "name": "兆飛鴻有限公司",
+        "addr": "台南市安平區永華十一街17巷25號7樓之2",
+        "prn": "杜鎧兆"
+    },
+    "name": "後龍鎮過港段448-7地號太陽光電案場",
+    "addr": "台南市安平區健康三街140號5樓之一",
+    "eqpm_kind": "URE DBK410HFA",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.41,
+    "eqpm_num": 510,
+    "eqpm_cap_tot": 209.1,
+    "township": "後龍鎮",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "後龍鎮過港段448-7地號",
+    "land_area": "2576",
+    "use_part": "6-山坡地保育區",
+    "appl_use_area": "2576",
+    "land_user_ct": "5-農牧用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "2-營運中",
+    "remark": "",
+    "position": {
+        "x": 24.573514,
+        "y": 120.716815,
+        "coordinates": [
+            24.573514,
+            120.716815
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "62206c6e24324d032813e2ea",
+        "660a5123e7186c1d13ecb51f",
+        "683e562693f3c33afcaecfc9"
+    ],
+    "attachments": []
+}

@@ -1,0 +1,42 @@
+{
+    "id": 68,
+    "no": 67,
+    "company": {
+        "unfNo": "85054456",
+        "name": "碳井能源有限公司",
+        "addr": "台中市西區昇平里福人街142號5樓之10",
+        "prn": "楊淑芬"
+    },
+    "name": "造橋鄉龍昇段329、405、410、415地號太陽光電案場",
+    "addr": "彰化縣溪湖鎮大竹里5鄰平和街125巷40號",
+    "eqpm_kind": "TS60-AMH-380 H1",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.38,
+    "eqpm_num": 4016,
+    "eqpm_cap_tot": 1526.08,
+    "township": "造橋鄉",
+    "inCity": false,
+    "existedBio": true,
+    "f_land_nbr": "造橋鄉龍昇段329、405、410、415地號",
+    "land_area": "15033.16",
+    "use_part": "6-山坡地保育區",
+    "appl_use_area": "15033.16",
+    "land_user_ct": "19-特定目的事業用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "2-營運中",
+    "position": {
+        "x": 24.63671,
+        "y": 120.83088,
+        "coordinates": [
+            24.63671,
+            120.83088
+        ],
+        "type": "Point"
+    },
+    "waterId": "63a3a79fbccccc1c94af6ff3",
+    "visitPhotos": [],
+    "plans": [
+        "635a1a153aad3215b59cff6c"
+    ],
+    "attachments": []
+}

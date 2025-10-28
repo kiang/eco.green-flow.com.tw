@@ -1,0 +1,44 @@
+{
+    "id": 47,
+    "no": 47,
+    "company": {
+        "unfNo": "85054456",
+        "name": "碳井能源有限公司",
+        "addr": "台中市西區昇平里福人街142號5樓之10",
+        "prn": "楊淑芬"
+    },
+    "name": "公館鄉福東段224、225、226地號太陽光電案場",
+    "addr": "彰化縣溪湖鎮大竹里 5鄰平和街 125巷40號",
+    "eqpm_kind": "WST-375MGL",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.375,
+    "eqpm_num": 2544,
+    "eqpm_cap_tot": 954,
+    "township": "公館鄉",
+    "inCity": false,
+    "existedBio": true,
+    "f_land_nbr": "公館鄉福東段224、225、226地號",
+    "land_area": "15837.87",
+    "use_part": "山坡地保育區",
+    "appl_use_area": "15837.87",
+    "land_user_ct": "19-特定目的事業用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "2-營運中",
+    "position": {
+        "x": 24.46875,
+        "y": 120.83586,
+        "coordinates": [
+            24.46875,
+            120.83586
+        ],
+        "type": "Point"
+    },
+    "waterId": "6222eaccb2c6f0392dca5c42",
+    "visitPhotos": [],
+    "plans": [
+        "6220a3a2b2c6f0392dc9c414",
+        "6462e9d405cbbb5403af8c8e",
+        "657beef55a7d8d0c4d2b482d"
+    ],
+    "attachments": []
+}

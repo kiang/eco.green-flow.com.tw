@@ -1,0 +1,41 @@
+{
+    "id": 66,
+    "no": 65,
+    "company": {
+        "unfNo": "83648258",
+        "name": "鑫禧能源有限公司",
+        "addr": "台中市南屯區春社里義芳街27號7樓之1",
+        "prn": "梁雅惠"
+    },
+    "name": "三義鄉雙潭段912地號太陽光電案場",
+    "addr": "桃園市觀音區大同里8鄰中山路二段1165號",
+    "eqpm_kind": "370W單晶矽高效能光電板",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.37,
+    "eqpm_num": 734,
+    "eqpm_cap_tot": 271.58,
+    "township": "三義鄉",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "三義鄉雙潭段912地號",
+    "land_area": "2847.23",
+    "use_part": "6-山坡地保育區",
+    "appl_use_area": "2847.23",
+    "land_user_ct": "5-農牧用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "2-營運中",
+    "position": {
+        "x": 24.40796,
+        "y": 120.79014,
+        "coordinates": [
+            24.40796,
+            120.79014
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "635a19da3aad3215b59cfcef"
+    ],
+    "attachments": []
+}

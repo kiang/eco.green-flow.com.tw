@@ -1,0 +1,125 @@
+{
+    "total": 155,
+    "resources": [
+        {
+            "id": 153,
+            "no": 151,
+            "name": "通霄鎮湖內段692地號(重測前內湖段89-1地號)太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "82935751",
+                "name": "洪興能源開發有限公司",
+                "addr": "南投縣南投市營北里學藝路38號1樓",
+                "prn": "黃明利"
+            },
+            "township": "通霄鎮",
+            "inCity": false,
+            "existedBio": false,
+            "position": {
+                "x": 24.49639,
+                "y": 120.71568,
+                "coordinates": [
+                    24.49639,
+                    120.71568
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 154,
+            "no": 152,
+            "name": "頭份市尖山下段1225地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "83483185",
+                "name": "日軒電業股份有限公司",
+                "addr": "南投縣草屯鎮石川里石川路14-25號2樓",
+                "prn": "洪柏松"
+            },
+            "township": "頭份市",
+            "inCity": false,
+            "existedBio": false,
+            "position": {
+                "x": 24.65538,
+                "y": 120.89208,
+                "coordinates": [
+                    24.65538,
+                    120.89208
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 155,
+            "no": 153,
+            "name": "通霄鎮白沙段1283地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "59132153",
+                "name": "柏興水電科技有限公司",
+                "addr": "南投縣草屯鎮石川里石川路14-23號2樓",
+                "prn": "洪柏超"
+            },
+            "township": "通霄鎮",
+            "inCity": false,
+            "existedBio": false,
+            "position": {
+                "x": 24.56362,
+                "y": 120.70609,
+                "coordinates": [
+                    24.56362,
+                    120.70609
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 156,
+            "no": 154,
+            "name": "通霄鎮湖內段693、695地號(重測前內湖段89、90地號)太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "53998714",
+                "name": "輝宏有限公司",
+                "addr": "南投縣草屯鎮富泰里富林路一段253巷5號2樓",
+                "prn": "周秉陞"
+            },
+            "township": "通霄鎮",
+            "inCity": false,
+            "existedBio": false,
+            "position": {
+                "x": 24.49658,
+                "y": 120.71598,
+                "coordinates": [
+                    24.49658,
+                    120.71598
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 157,
+            "no": 155,
+            "name": "頭屋鄉頭屋段15、15-1、15-2、15-3、16、912-5、912-16地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "85071265",
+                "name": "日元太陽能股份有限公司",
+                "addr": "桃園市桃園區同安里新埔六街99號19樓",
+                "prn": "蔡忠志"
+            },
+            "township": "頭屋鄉",
+            "inCity": false,
+            "existedBio": false,
+            "position": {
+                "x": 24.577126,
+                "y": 120.874793,
+                "coordinates": [
+                    24.577126,
+                    120.874793
+                ],
+                "type": "Point"
+            }
+        }
+    ]
+}

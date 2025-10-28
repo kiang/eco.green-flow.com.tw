@@ -1,0 +1,39 @@
+{
+    "id": 78,
+    "no": 77,
+    "company": {
+        "unfNo": "54737359",
+        "name": "永業能源有限公司",
+        "addr": "新北市新莊區中正路694巷35號8樓",
+        "prn": "曾楹蘇"
+    },
+    "name": "通霄鎮通南段430-2、430-3、430-10地號太陽光電案場",
+    "addr": "新北市新莊區光華里8鄰光華街51號三樓",
+    "eqpm_kind": "Sun Vivo-PM060MW5",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.35,
+    "eqpm_num": 1426,
+    "eqpm_cap_tot": 499.1,
+    "township": "通霄鎮",
+    "inCity": true,
+    "existedBio": false,
+    "f_land_nbr": "通霄鎮通南段430-2、430-3、430-10地號",
+    "land_area": "5157.82",
+    "appl_use_area": "5157.82",
+    "land_attr": "2-租用",
+    "curr_sttn": "1-施工中",
+    "position": {
+        "x": 24.47905,
+        "y": 120.67919,
+        "coordinates": [
+            24.47905,
+            120.67919
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "6379ea431cc2653cbdeec3d7"
+    ],
+    "attachments": []
+}

@@ -1,0 +1,39 @@
+{
+    "id": 73,
+    "no": 72,
+    "company": {
+        "unfNo": "*",
+        "name": "陳進福",
+        "addr": "台中市太平區泰順路335號",
+        "prn": "陳進福"
+    },
+    "name": "苑裡鎮房裡段28-2、356-1地號太陽光電案場",
+    "addr": "嘉義縣嘉義市驛站里17鄰永和路132號",
+    "eqpm_kind": "0.31KW高效能模組",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.31,
+    "eqpm_num": 312,
+    "eqpm_cap_tot": 96.72,
+    "township": "苑裡鎮",
+    "inCity": true,
+    "existedBio": false,
+    "f_land_nbr": "苑裡鎮房裡段28-2、356-1地號",
+    "land_area": "790",
+    "appl_use_area": "790",
+    "land_attr": "2-租用",
+    "curr_sttn": "2-營運中",
+    "position": {
+        "x": 24.4333,
+        "y": 120.65268,
+        "coordinates": [
+            24.4333,
+            120.65268
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "6379ea951cc2653cbdeec4e3"
+    ],
+    "attachments": []
+}

@@ -1,0 +1,54 @@
+{
+    "id": 23,
+    "no": 23,
+    "company": {
+        "unfNo": "85049139",
+        "name": "西歐凸股份有限公司",
+        "addr": "台中市西屯區朝富路213號24樓之7",
+        "prn": "張三河"
+    },
+    "name": "三灣鄉崁頂寮段281-2地號太陽光電案場",
+    "addr": "苗栗縣三義鄉鯉魚潭村13鄰三櫃7號",
+    "eqpm_kind": "URE-D7M330H7A",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.33,
+    "eqpm_num": 3008,
+    "eqpm_cap_tot": 993.64,
+    "township": "三灣鄉",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "三灣鄉崁頂寮段281-2地號",
+    "land_area": "11872.43",
+    "use_part": "山坡地保育區",
+    "appl_use_area": "11872.43",
+    "land_user_ct": "特定目的事業用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "2-營運中",
+    "position": {
+        "x": 24.647873,
+        "y": 120.983977,
+        "coordinates": [
+            24.647873,
+            120.983977
+        ],
+        "type": "Point"
+    },
+    "waterId": "6222e9c9b2c6f0392dca5c3a",
+    "visitPdf": "62209a08b2c6f0392dc9a8e6",
+    "visitPhotos": [
+        "6222e2efb2c6f0392dca4f61",
+        "6222e2f0b2c6f0392dca4f70",
+        "6222e2f0b2c6f0392dca4f7e",
+        "6222e2f1b2c6f0392dca4f93",
+        "6222e2f2b2c6f0392dca4fa5",
+        "6222e2f2b2c6f0392dca4fbc",
+        "6222e2f3b2c6f0392dca4fd5"
+    ],
+    "plans": [
+        "62209dcbb2c6f0392dc9b5b7",
+        "640a73b2c304937a75fc6698"
+    ],
+    "attachments": [
+        "6278b89ab9e803672bc6c610"
+    ]
+}

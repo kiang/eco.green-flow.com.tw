@@ -1,0 +1,43 @@
+{
+    "id": 55,
+    "no": 54,
+    "company": {
+        "unfNo": "82935751",
+        "name": "洪興能源開發有限公司",
+        "addr": "新北市新莊區中華路2段294號",
+        "prn": "吳國榮"
+    },
+    "name": "通霄鎮通平段1058地號太陽光電案場",
+    "addr": "台中市大甲區通天路40之1號",
+    "eqpm_kind": "SOLAR FA SF-M77SBH550TW",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.55,
+    "eqpm_num": 697,
+    "eqpm_cap_tot": 383.35,
+    "township": "通霄鎮",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "通霄鎮通平段1058地號",
+    "land_area": "2986.05",
+    "use_part": "2-一般農業區",
+    "appl_use_area": "2986.05",
+    "land_user_ct": "5-農牧用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "3-未施工",
+    "position": {
+        "x": 24.50642,
+        "y": 120.68511,
+        "coordinates": [
+            24.50642,
+            120.68511
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "627318b6b9e803672bc6a9ab",
+        "685d0aaafb47894168dfa1b0",
+        "685d0aaafb47894168dfa201"
+    ],
+    "attachments": []
+}

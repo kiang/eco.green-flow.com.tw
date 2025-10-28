@@ -1,0 +1,43 @@
+{
+    "id": 58,
+    "no": 57,
+    "company": {
+        "unfNo": "82935751",
+        "name": "洪興能源開發有限公司",
+        "addr": "新北市新莊區中華路2段294號",
+        "prn": "吳國榮"
+    },
+    "name": "通霄鎮通灣段729、730、733、734、735、736地號太陽光電案場",
+    "addr": "新北市新莊區中華路2段294號",
+    "eqpm_kind": "JA SOLAR JAM72S30-550\/MR",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.55,
+    "eqpm_num": 1710,
+    "eqpm_cap_tot": 940.5,
+    "township": "通霄鎮",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "通霄鎮通灣段729、730、733、734、735、736地號",
+    "land_area": "7560.35",
+    "use_part": "2-一般農業區",
+    "appl_use_area": "7560.35",
+    "land_user_ct": "5-農牧用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "3-未施工",
+    "position": {
+        "x": 24.51832,
+        "y": 120.69119,
+        "coordinates": [
+            24.51832,
+            120.69119
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "62731b62b9e803672bc6ab06",
+        "685d0bd0fb47894168dfa26e",
+        "68c238fa32a88347b873c2b6"
+    ],
+    "attachments": []
+}

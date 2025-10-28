@@ -1,0 +1,40 @@
+{
+    "id": 75,
+    "no": 74,
+    "company": {
+        "unfNo": "66810641",
+        "name": "兆利綠能有限公司",
+        "addr": "新北市五股區水碓路22巷6號3樓",
+        "prn": "何書緯"
+    },
+    "name": "苑裡鎮西海段1316地號太陽光電案場",
+    "addr": "新北市樹林區佳園路一段80巷42號",
+    "eqpm_kind": "XS60CB-320-T",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.32,
+    "eqpm_num": 312,
+    "eqpm_cap_tot": 99.84,
+    "township": "苑裡鎮",
+    "inCity": true,
+    "existedBio": false,
+    "f_land_nbr": "苑裡鎮西海段1316地號",
+    "land_area": "1344",
+    "appl_use_area": "1344",
+    "land_attr": "2-租用",
+    "curr_sttn": "2-營運中",
+    "remark": "設備移轉至育渲投資有限公司",
+    "position": {
+        "x": 24.43319,
+        "y": 120.64337,
+        "coordinates": [
+            24.43319,
+            120.64337
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "6379ea7b1cc2653cbdeec4b2"
+    ],
+    "attachments": []
+}

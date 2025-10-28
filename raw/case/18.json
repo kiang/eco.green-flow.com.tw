@@ -1,0 +1,50 @@
+{
+    "id": 18,
+    "no": 18,
+    "company": {
+        "unfNo": "24838112",
+        "name": "陽光綠能股份有限公司",
+        "addr": "台中市南屯區精科中路22號2樓",
+        "prn": "許俊吉"
+    },
+    "name": "通霄鎮內湖西段89、89-2、90、100、101、103地號太陽光電案場",
+    "addr": "台中市南屯區豐功路36號",
+    "eqpm_kind": "URE-D1K330H3A",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.33,
+    "eqpm_num": 4542,
+    "eqpm_cap_tot": 1498.86,
+    "township": "通霄鎮",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "通霄鎮內湖西段89、89-2、90、100、101、103地號",
+    "land_area": "15211.78",
+    "use_part": "山坡地保育區",
+    "appl_use_area": "15211.78",
+    "land_user_ct": "特定目的事業用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "2-營運中",
+    "position": {
+        "x": 24.501962,
+        "y": 120.700245,
+        "coordinates": [
+            24.501962,
+            120.700245
+        ],
+        "type": "Point"
+    },
+    "waterId": "6222e7d2b2c6f0392dca58e4",
+    "visitPdf": "63b7dcb6dd15ae48674b46df",
+    "visitPhotos": [
+        "63b7dc93dd15ae48674b4680",
+        "63b7dc94dd15ae48674b4695",
+        "63b7dc94dd15ae48674b46a6",
+        "63b7dc94dd15ae48674b46b8",
+        "63b7dc95dd15ae48674b46ce"
+    ],
+    "plans": [
+        "62209d46b2c6f0392dc9b35b",
+        "657bf2665a7d8d0c4d2b4af6"
+    ],
+    "attachments": []
+}

@@ -1,0 +1,43 @@
+{
+    "id": 64,
+    "no": 63,
+    "company": {
+        "unfNo": "83432172",
+        "name": "環台光電股份有限公司",
+        "addr": "台中市大肚區王田里沙田路一段320巷50號",
+        "prn": "李韋德"
+    },
+    "name": "頭屋鄉二岡坪段二岡坪小段300地號太陽光電案場",
+    "addr": "台中市西屯區惠來里七鄰市政北二路35號10樓之2",
+    "eqpm_kind": "AUO-PM060MW4_325",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.325,
+    "eqpm_num": 1536,
+    "eqpm_cap_tot": 499.2,
+    "township": "頭屋鄉",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "頭屋鄉二岡坪段二岡坪小段300地號",
+    "land_area": "4815",
+    "use_part": "6-山坡地保育區",
+    "appl_use_area": "4815",
+    "land_user_ct": "5-農牧用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "1-施工中",
+    "position": {
+        "x": 24.550887,
+        "y": 120.851087,
+        "coordinates": [
+            24.550887,
+            120.851087
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "635a164b3aad3215b59cfbf6",
+        "657beed35a7d8d0c4d2b4804",
+        "657bf29b5a7d8d0c4d2b4b80"
+    ],
+    "attachments": []
+}

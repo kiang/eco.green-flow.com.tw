@@ -1,0 +1,41 @@
+{
+    "id": 26,
+    "no": 26,
+    "company": {
+        "unfNo": "42864689",
+        "name": "育渲投資有限公司",
+        "addr": "台北市文山區木柵路二段109巷100弄50號4樓",
+        "prn": "杜念軒"
+    },
+    "name": "造橋鄉大潭段892地號太陽光電案場",
+    "addr": "台北市文山區木柵路二段109巷100弄50號4樓",
+    "eqpm_kind": "MOTECH XS60CB-320-T",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.32,
+    "eqpm_num": 2335,
+    "eqpm_cap_tot": 747.2,
+    "township": "造橋鄉",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "造橋鄉大潭段892地號",
+    "land_area": "6549.51",
+    "use_part": "6-山坡地保育區",
+    "appl_use_area": "6549.51",
+    "land_user_ct": "特定目的事業用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "2-營運中",
+    "position": {
+        "x": 24.629512,
+        "y": 120.822337,
+        "coordinates": [
+            24.629512,
+            120.822337
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "62209e36b2c6f0392dc9b633"
+    ],
+    "attachments": []
+}

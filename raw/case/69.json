@@ -1,0 +1,42 @@
+{
+    "id": 69,
+    "no": 68,
+    "company": {
+        "unfNo": "05072925",
+        "name": "中租迪和股份有限公司",
+        "addr": "台北市內湖區瑞光路362號8樓至12樓",
+        "prn": "陳鳳龍"
+    },
+    "name": "三灣鄉北下林坪段654、655地號太陽光電案場",
+    "addr": "台北市內湖區港墘里20鄰瑞光路362號",
+    "eqpm_kind": "Sun Bravo-PM060MW5",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.35,
+    "eqpm_num": 754,
+    "eqpm_cap_tot": 263.9,
+    "township": "三灣鄉",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "三灣鄉北下林坪段654、655地號",
+    "land_area": "2315.9",
+    "use_part": "6-山坡地保育區",
+    "appl_use_area": "2315.9",
+    "land_user_ct": "5-農牧用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "1-施工中",
+    "position": {
+        "x": 24.641698,
+        "y": 120.949224,
+        "coordinates": [
+            24.641698,
+            120.949224
+        ],
+        "type": "Point"
+    },
+    "waterId": "63a3a72ebccccc1c94af6fee",
+    "visitPhotos": [],
+    "plans": [
+        "635f11483aad3215b59cfff4"
+    ],
+    "attachments": []
+}

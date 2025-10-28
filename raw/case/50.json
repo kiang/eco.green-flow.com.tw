@@ -1,0 +1,44 @@
+{
+    "id": 50,
+    "no": 50,
+    "company": {
+        "unfNo": "24923905",
+        "name": "兆明升股份有限公司",
+        "addr": "彰化縣芳苑鄉漢寶村成功路128號1樓",
+        "prn": "杜鎧兆"
+    },
+    "name": "造橋鄉龍昇段217地號太陽光電案場",
+    "addr": "台南市安平區健康三街140號5樓之一",
+    "eqpm_kind": "URE DBK410HFA",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.41,
+    "eqpm_num": 325,
+    "eqpm_cap_tot": 133.25,
+    "township": "造橋鄉",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "造橋鄉龍昇段217地號",
+    "land_area": "2296",
+    "use_part": "山坡地保育區",
+    "appl_use_area": "2296",
+    "land_user_ct": "19-特定目的事業用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "2-營運中",
+    "remark": "",
+    "position": {
+        "x": 24.64427,
+        "y": 120.8309,
+        "coordinates": [
+            24.64427,
+            120.8309
+        ],
+        "type": "Point"
+    },
+    "waterId": "6222e9e7b2c6f0392dca5c3f",
+    "visitPhotos": [],
+    "plans": [
+        "6220a3e8b2c6f0392dc9c5ad",
+        "6861f2644e94db789ef2e55f"
+    ],
+    "attachments": []
+}

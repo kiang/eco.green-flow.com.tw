@@ -1,0 +1,41 @@
+{
+    "id": 43,
+    "no": 43,
+    "company": {
+        "unfNo": "58484926",
+        "name": "千陽企業有限公司",
+        "addr": "基隆市暖暖區東勢街26巷119號7樓",
+        "prn": "高堃榮"
+    },
+    "name": "頭份市濫坑段156-16地號太陽光電案場",
+    "addr": "台北市信義區五全里3鄰松信路131號4樓",
+    "eqpm_kind": "URE-D2K340H7A",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.34,
+    "eqpm_num": 1170,
+    "eqpm_cap_tot": 397.8,
+    "township": "頭份市",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "頭份市濫坑段156-16地號",
+    "land_area": "4,189",
+    "use_part": "山坡地保育區",
+    "appl_use_area": "4,189",
+    "land_user_ct": "農牧用地",
+    "land_attr": "2-租用",
+    "remark": "",
+    "position": {
+        "x": 24.63794,
+        "y": 120.88949,
+        "coordinates": [
+            24.63794,
+            120.88949
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "6220a30bb2c6f0392dc9c1b0"
+    ],
+    "attachments": []
+}

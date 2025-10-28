@@ -1,0 +1,39 @@
+{
+    "id": 84,
+    "no": 83,
+    "company": {
+        "unfNo": "83719485",
+        "name": "磐軒股份有限公司",
+        "addr": "臺中市西屯區港尾里中清路三段97號",
+        "prn": "廖日以"
+    },
+    "name": "後龍鎮新港段埔頂小段211-2地號太陽光電案場",
+    "addr": "台北市文山區樟文里13鄰木新路三段280號三樓之7",
+    "eqpm_kind": "AUO PM060MW6_350W",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.35,
+    "eqpm_num": 486,
+    "eqpm_cap_tot": 170.1,
+    "township": "後龍鎮",
+    "inCity": true,
+    "existedBio": false,
+    "f_land_nbr": "後龍鎮新港段埔頂小段211-2地號",
+    "land_area": "1251",
+    "appl_use_area": "1251",
+    "land_attr": "2-租用",
+    "curr_sttn": "2-營運中",
+    "position": {
+        "x": 24.61757,
+        "y": 120.82428,
+        "coordinates": [
+            24.61757,
+            120.82428
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "6379e97c1cc2653cbdeebec4"
+    ],
+    "attachments": []
+}

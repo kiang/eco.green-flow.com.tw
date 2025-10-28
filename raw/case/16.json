@@ -1,0 +1,41 @@
+{
+    "id": 16,
+    "no": 16,
+    "company": {
+        "unfNo": "05072925",
+        "name": "中租迪和股份有限公司",
+        "addr": "台北市內湖區瑞光路362號6樓",
+        "prn": "陳鳳龍"
+    },
+    "name": "苑裡鎮南勢林坑段494地號太陽光電案場",
+    "addr": "台北市內湖區港墘里20鄰瑞光路362號",
+    "eqpm_kind": "URE-D7M325H7A",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.325,
+    "eqpm_num": 1096,
+    "eqpm_cap_tot": 356.2,
+    "township": "苑裡鎮",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "苑裡鎮南勢林坑段494地號",
+    "land_area": "3471.77",
+    "use_part": "一般農業區",
+    "appl_use_area": "3471.77",
+    "land_user_ct": "特定目的事業用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "2-營運中",
+    "position": {
+        "x": 24.388656,
+        "y": 120.702168,
+        "coordinates": [
+            24.388656,
+            120.702168
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "62209d15b2c6f0392dc9b237"
+    ],
+    "attachments": []
+}

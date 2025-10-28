@@ -1,0 +1,605 @@
+{
+    "total": 155,
+    "resources": [
+        {
+            "id": 102,
+            "no": 101,
+            "name": "苗栗市嘉盛段1424地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "83536009",
+                "name": "聚能光電有限公司",
+                "addr": "臺北市松山區復興南路1段45號3樓之1",
+                "prn": "古祿榮"
+            },
+            "township": "苗栗市",
+            "inCity": true,
+            "existedBio": false,
+            "position": {
+                "x": 24.57929,
+                "y": 120.8303,
+                "coordinates": [
+                    24.57929,
+                    120.8303
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 103,
+            "no": 102,
+            "name": "苗栗市嘉盛段1426地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "83536009",
+                "name": "聚能光電有限公司",
+                "addr": "臺北市松山區復興南路1段45號3樓之1",
+                "prn": "古祿榮"
+            },
+            "township": "苗栗市",
+            "inCity": true,
+            "existedBio": false,
+            "position": {
+                "x": 24.57889,
+                "y": 120.82997,
+                "coordinates": [
+                    24.57889,
+                    120.82997
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 104,
+            "no": 103,
+            "name": "公館鄉五谷岡段1059地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "42973912",
+                "name": "康信開發有限公司",
+                "addr": "屏東縣竹田鄉鳳明村鳳安路18巷123號1樓",
+                "prn": "林更岳"
+            },
+            "township": "公館鄉",
+            "inCity": true,
+            "existedBio": false,
+            "position": {
+                "x": 24.5171,
+                "y": 120.83075,
+                "coordinates": [
+                    24.5171,
+                    120.83075
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 105,
+            "no": 104,
+            "name": "公館鄉五谷岡段1059-5地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "54998473",
+                "name": "拓旭能源有限公司",
+                "addr": "屏東縣潮州鎮泗林里開元三巷9之3號1樓",
+                "prn": "林更岳"
+            },
+            "township": "公館鄉",
+            "inCity": true,
+            "existedBio": false,
+            "position": {
+                "x": 24.51683,
+                "y": 120.83034,
+                "coordinates": [
+                    24.51683,
+                    120.83034
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 106,
+            "no": 105,
+            "name": "公館鄉五谷岡段1071地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "42973912",
+                "name": "康信開發有限公司",
+                "addr": "屏東縣竹田鄉鳳明村鳳安路18巷123號1樓",
+                "prn": "林更岳"
+            },
+            "township": "公館鄉",
+            "inCity": true,
+            "existedBio": false,
+            "position": {
+                "x": 24.51676,
+                "y": 120.83145,
+                "coordinates": [
+                    24.51676,
+                    120.83145
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 107,
+            "no": 106,
+            "name": "公館鄉五谷岡段862地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "83539168",
+                "name": "太旭綠能股份有限公司",
+                "addr": "臺北市大安區大安路1段31巷41號1樓",
+                "prn": "鄭旭捷"
+            },
+            "township": "公館鄉",
+            "inCity": true,
+            "existedBio": false,
+            "position": {
+                "x": 24.52649,
+                "y": 120.82268,
+                "coordinates": [
+                    24.52649,
+                    120.82268
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 108,
+            "no": 107,
+            "name": "公館鄉五谷岡段1056-1地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "82797053",
+                "name": "以諾工程技術顧問有限公司",
+                "addr": "臺北市南港區園區街3號10樓之2",
+                "prn": "曾國鴻"
+            },
+            "township": "公館鄉",
+            "inCity": true,
+            "existedBio": false,
+            "position": {
+                "x": 24.51577,
+                "y": 120.83045,
+                "coordinates": [
+                    24.51577,
+                    120.83045
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 109,
+            "no": 108,
+            "name": "公館鄉五谷岡段1073地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "82797053",
+                "name": "以諾工程技術顧問有限公司",
+                "addr": "臺北市南港區園區街3號10樓之2",
+                "prn": "曾國鴻"
+            },
+            "township": "公館鄉",
+            "inCity": true,
+            "existedBio": false,
+            "position": {
+                "x": 24.51583,
+                "y": 120.83116,
+                "coordinates": [
+                    24.51583,
+                    120.83116
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 110,
+            "no": 109,
+            "name": "公館鄉五谷岡段1074地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "82797053",
+                "name": "以諾工程技術顧問有限公司",
+                "addr": "臺北市南港區園區街3號10樓之2",
+                "prn": "曾國鴻"
+            },
+            "township": "公館鄉",
+            "inCity": true,
+            "existedBio": false,
+            "position": {
+                "x": 24.51558,
+                "y": 120.83116,
+                "coordinates": [
+                    24.51558,
+                    120.83116
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 111,
+            "no": 110,
+            "name": "公館鄉五谷岡段1074-1地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "82797053",
+                "name": "以諾工程技術顧問有限公司",
+                "addr": "臺北市南港區園區街3號10樓之2",
+                "prn": "曾國鴻"
+            },
+            "township": "公館鄉",
+            "inCity": true,
+            "existedBio": false,
+            "position": {
+                "x": 24.51533,
+                "y": 120.83117,
+                "coordinates": [
+                    24.51533,
+                    120.83117
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 112,
+            "no": 111,
+            "name": "公館鄉五谷岡段1075地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "82797053",
+                "name": "以諾工程技術顧問有限公司",
+                "addr": "臺北市南港區園區街3號10樓之2",
+                "prn": "曾國鴻"
+            },
+            "township": "公館鄉",
+            "inCity": true,
+            "existedBio": false,
+            "position": {
+                "x": 24.51499,
+                "y": 120.83121,
+                "coordinates": [
+                    24.51499,
+                    120.83121
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 113,
+            "no": 112,
+            "name": "公館鄉鶴子岡段1219地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "82797053",
+                "name": "以諾工程技術顧問有限公司",
+                "addr": "臺北市南港區園區街3號10樓之2",
+                "prn": "曾國鴻"
+            },
+            "township": "公館鄉",
+            "inCity": true,
+            "existedBio": false,
+            "position": {
+                "x": 24.51583,
+                "y": 120.83219,
+                "coordinates": [
+                    24.51583,
+                    120.83219
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 114,
+            "no": 113,
+            "name": "公館鄉鶴子岡段1219-1地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "82797053",
+                "name": "以諾工程技術顧問有限公司",
+                "addr": "臺北市南港區園區街3號10樓之2",
+                "prn": "曾國鴻"
+            },
+            "township": "公館鄉",
+            "inCity": true,
+            "existedBio": false,
+            "position": {
+                "x": 24.51563,
+                "y": 120.83213,
+                "coordinates": [
+                    24.51563,
+                    120.83213
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 115,
+            "no": 114,
+            "name": "公館鄉五谷岡段1055地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "82797053",
+                "name": "以諾工程技術顧問有限公司",
+                "addr": "臺北市南港區園區街3號10樓之2",
+                "prn": "曾國鴻"
+            },
+            "township": "公館鄉",
+            "inCity": true,
+            "existedBio": false,
+            "position": {
+                "x": 24.51551,
+                "y": 120.83044,
+                "coordinates": [
+                    24.51551,
+                    120.83044
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 116,
+            "no": 115,
+            "name": "公館鄉五谷岡段972地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "83432172",
+                "name": "環台光電股份有限公司",
+                "addr": "台中市大肚區沙田路一段320巷50號",
+                "prn": "李韋德"
+            },
+            "township": "公館鄉",
+            "inCity": true,
+            "existedBio": false,
+            "position": {
+                "x": 24.52265,
+                "y": 120.82553,
+                "coordinates": [
+                    24.52265,
+                    120.82553
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 117,
+            "no": 116,
+            "name": "公館鄉麻齊寮段525地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "83539168",
+                "name": "太旭綠能股份有限公司",
+                "addr": "臺北市大安區大安路1段31巷41號1樓",
+                "prn": "鄭旭捷"
+            },
+            "township": "公館鄉",
+            "inCity": true,
+            "existedBio": false,
+            "position": {
+                "x": 24.51474,
+                "y": 120.82656,
+                "coordinates": [
+                    24.51474,
+                    120.82656
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 118,
+            "no": 117,
+            "name": "公館鄉五谷岡段933、934地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "83525220",
+                "name": "浩德能源有限公司",
+                "addr": "台南市北區大和里文賢路735巷46號2樓",
+                "prn": "呂唐緯"
+            },
+            "township": "公館鄉",
+            "inCity": true,
+            "existedBio": false,
+            "position": {
+                "x": 24.52035,
+                "y": 120.82494,
+                "coordinates": [
+                    24.52035,
+                    120.82494
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 119,
+            "no": 118,
+            "name": "公館鄉鶴子岡段679地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "83525220",
+                "name": "浩德能源有限公司",
+                "addr": "台南市北區大和里文賢路735巷46號2樓",
+                "prn": "呂唐緯"
+            },
+            "township": "公館鄉",
+            "inCity": true,
+            "existedBio": false,
+            "position": {
+                "x": 24.53299,
+                "y": 120.82321,
+                "coordinates": [
+                    24.53299,
+                    120.82321
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 120,
+            "no": 119,
+            "name": "公館鄉麻齊寮段525-1地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "83539168",
+                "name": "太旭綠能股份有限公司",
+                "addr": "臺北市大安區大安路1段31巷41號1樓",
+                "prn": "鄭旭捷"
+            },
+            "township": "公館鄉",
+            "inCity": true,
+            "existedBio": false,
+            "position": {
+                "x": 24.51455,
+                "y": 120.82649,
+                "coordinates": [
+                    24.51455,
+                    120.82649
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 121,
+            "no": 120,
+            "name": "三灣鄉南銅鏡段856、860地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "45891858",
+                "name": "兆飛鴻有限公司",
+                "addr": "台南市安平區",
+                "prn": "杜鎧兆"
+            },
+            "township": "三灣鄉",
+            "inCity": false,
+            "existedBio": true,
+            "position": {
+                "x": 24.665202,
+                "y": 120.973052,
+                "coordinates": [
+                    24.665202,
+                    120.973052
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 122,
+            "no": 121,
+            "name": "三灣鄉北銅鏡段1021地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "24923905",
+                "name": "兆明升股份有限公司",
+                "addr": "彰化縣芳苑鄉漢寶村成功路128號1樓 ",
+                "prn": "杜鎧兆"
+            },
+            "township": "三灣鄉",
+            "inCity": false,
+            "existedBio": true,
+            "position": {
+                "x": 24.66454,
+                "y": 120.98082,
+                "coordinates": [
+                    24.66454,
+                    120.98082
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 124,
+            "no": 122,
+            "name": "頭份市藤坪段495地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "56671228",
+                "name": "佳金科技有限公司",
+                "addr": "苗栗縣苗栗市維祥里一四鄰復興路二段212號",
+                "prn": "傅煒均"
+            },
+            "township": "頭份市",
+            "inCity": false,
+            "existedBio": false,
+            "position": {
+                "x": 24.63764,
+                "y": 120.88763,
+                "coordinates": [
+                    24.63764,
+                    120.88763
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 125,
+            "no": 123,
+            "name": "頭份市僑善段416、417、424地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "64914163",
+                "name": "晶紘能源有限公司",
+                "addr": "臺中市北屯區文心路三段447號4樓",
+                "prn": "鄭文彰"
+            },
+            "township": "頭份市",
+            "inCity": false,
+            "existedBio": false,
+            "position": {
+                "x": 24.68636,
+                "y": 120.93826,
+                "coordinates": [
+                    24.68636,
+                    120.93826
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 126,
+            "no": 124,
+            "name": "三灣鄉北銅鏡段761地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "45891858",
+                "name": "兆飛鴻有限公司",
+                "addr": "臺南市安平區華平里華平路487號3樓",
+                "prn": "杜鎧兆"
+            },
+            "township": "三灣鄉",
+            "inCity": false,
+            "existedBio": false,
+            "position": {
+                "x": 24.667891,
+                "y": 120.977657,
+                "coordinates": [
+                    24.667891,
+                    120.977657
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 127,
+            "no": 125,
+            "name": "三灣鄉北銅鏡段1004地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "45891858",
+                "name": "兆飛鴻有限公司",
+                "addr": "臺南市安平區華平里華平路487號3樓",
+                "prn": "杜鎧兆"
+            },
+            "township": "三灣鄉",
+            "inCity": false,
+            "existedBio": false,
+            "position": {
+                "x": 24.667706,
+                "y": 120.976573,
+                "coordinates": [
+                    24.667706,
+                    120.976573
+                ],
+                "type": "Point"
+            }
+        }
+    ]
+}

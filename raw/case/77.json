@@ -1,0 +1,40 @@
+{
+    "id": 77,
+    "no": 76,
+    "company": {
+        "unfNo": "42973912",
+        "name": "康信開發有限公司",
+        "addr": "屏東縣竹田鄉鳳明村鳳安路18巷123號1樓",
+        "prn": "林更岳"
+    },
+    "name": "銅鑼鄉東田洋段448-2地號太陽光電案場",
+    "addr": "屏東縣竹田鄉鳳明村鳳安路18巷123號1樓",
+    "eqpm_kind": "330W模組",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.33,
+    "eqpm_num": 884,
+    "eqpm_cap_tot": 291.72,
+    "township": "銅鑼鄉",
+    "inCity": true,
+    "existedBio": false,
+    "f_land_nbr": "銅鑼鄉東田洋段448-2地號",
+    "land_area": "2493.59",
+    "appl_use_area": "2493.59",
+    "land_attr": "2-租用",
+    "position": {
+        "x": 24.47895,
+        "y": 120.78828,
+        "coordinates": [
+            24.47895,
+            120.78828
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "6397e11249415e6f487ae017"
+    ],
+    "attachments": [
+        "675100cde4ae4b0932c19961"
+    ]
+}

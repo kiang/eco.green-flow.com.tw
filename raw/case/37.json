@@ -1,0 +1,42 @@
+{
+    "id": 37,
+    "no": 37,
+    "company": {
+        "unfNo": "69425713",
+        "name": "普登銅鑼太陽能企業股份有限公司",
+        "addr": "新北市汐止區大同路一段239號9樓之6",
+        "prn": "鍾智友"
+    },
+    "name": "苑裡鎮苑裡坑段水柳坡小段185、185-3、186-1、187、188、189地號太陽光電案場",
+    "addr": "新北市汐止區大同路一段239號9樓之6",
+    "eqpm_kind": "TSEC-TS60-6MH-335 H1",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.335,
+    "eqpm_num": 3950,
+    "eqpm_cap_tot": 1332.25,
+    "township": "苑裡鎮",
+    "inCity": false,
+    "existedBio": true,
+    "f_land_nbr": "苑裡鎮苑裡坑段水柳坡小段185、185-3、186-1、187、188、189地號",
+    "land_area": "17846",
+    "use_part": "山坡地保育區",
+    "appl_use_area": "17846",
+    "land_user_ct": "特定目的事業用地",
+    "land_attr": "1-自用",
+    "curr_sttn": "2-營運中",
+    "position": {
+        "x": 24.4341,
+        "y": 120.693955,
+        "coordinates": [
+            24.4341,
+            120.693955
+        ],
+        "type": "Point"
+    },
+    "waterId": "6222ed27b2c6f0392dca5c57",
+    "visitPhotos": [],
+    "plans": [
+        "6220a16db2c6f0392dc9bd19"
+    ],
+    "attachments": []
+}

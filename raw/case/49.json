@@ -1,0 +1,44 @@
+{
+    "id": 49,
+    "no": 49,
+    "company": {
+        "unfNo": "50794309",
+        "name": "太頂綠能股份有限公司",
+        "addr": "臺北市信義區忠孝東路5段508號11樓之3",
+        "prn": "Phuan Ling Fong"
+    },
+    "name": "苗栗市聯大段1994、2042地號太陽光電案場",
+    "addr": "382H Pasir Panjan Road、Juluca、Singapore(117436)",
+    "eqpm_kind": "CSI-CS7N-650MB-AG",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.65,
+    "eqpm_num": 1808,
+    "eqpm_cap_tot": 1175.2,
+    "township": "苗栗市",
+    "inCity": false,
+    "existedBio": true,
+    "f_land_nbr": "苗栗市聯大段1994、2042地號",
+    "land_area": "9935.01",
+    "use_part": "山坡地保育區",
+    "appl_use_area": "9935.01",
+    "land_user_ct": "19-特定目的事業用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "1-施工中",
+    "remark": "",
+    "position": {
+        "x": 24.533671,
+        "y": 120.798629,
+        "coordinates": [
+            24.533671,
+            120.798629
+        ],
+        "type": "Point"
+    },
+    "waterId": "62afd57c718da35015f8b84d",
+    "visitPhotos": [],
+    "plans": [
+        "6220a3d2b2c6f0392dc9c513",
+        "643fdb7005cbbb5403af67ff"
+    ],
+    "attachments": []
+}

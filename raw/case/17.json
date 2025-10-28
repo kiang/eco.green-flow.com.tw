@@ -1,0 +1,62 @@
+{
+    "id": 17,
+    "no": 17,
+    "company": {
+        "unfNo": "50794309",
+        "name": "太頂綠能股份有限公司",
+        "addr": "臺北市信義區忠孝東路5段508號11樓之3",
+        "prn": "Phuan Ling Fong"
+    },
+    "name": "苗栗市南勢坑段下南勢坑小段272-23、 272-24、 272-25地號太陽光電案場",
+    "addr": "382H Pasir Panjan Road、Juluca、Singapore(117436)",
+    "eqpm_kind": "AUO-PM060MW4_330",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.33,
+    "eqpm_num": 4088,
+    "eqpm_cap_tot": 1349.04,
+    "township": "苗栗市",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "苗栗市南勢坑段下南勢坑小段272-23、 272-24、272-25地號",
+    "land_area": "12490",
+    "use_part": "山坡地保育區",
+    "appl_use_area": "12490",
+    "land_user_ct": "特定目的事業用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "2-營運中",
+    "position": {
+        "x": 24.574494,
+        "y": 120.801689,
+        "coordinates": [
+            24.574494,
+            120.801689
+        ],
+        "type": "Point"
+    },
+    "waterId": "6222e7b6b2c6f0392dca57e4",
+    "visitPdf": "622098aab2c6f0392dc9a826",
+    "visitPhotos": [
+        "62209862b2c6f0392dc9a6e0",
+        "62209863b2c6f0392dc9a6f1",
+        "62209863b2c6f0392dc9a701",
+        "62209864b2c6f0392dc9a712",
+        "62209864b2c6f0392dc9a723",
+        "62209864b2c6f0392dc9a73a",
+        "62209865b2c6f0392dc9a74c",
+        "62209865b2c6f0392dc9a75b",
+        "62209866b2c6f0392dc9a76a",
+        "62209866b2c6f0392dc9a778",
+        "62209866b2c6f0392dc9a787",
+        "62209867b2c6f0392dc9a796",
+        "62209867b2c6f0392dc9a7a5",
+        "62209868b2c6f0392dc9a7b6",
+        "62209868b2c6f0392dc9a7c4",
+        "62209869b2c6f0392dc9a7d3",
+        "62209869b2c6f0392dc9a7e7"
+    ],
+    "plans": [
+        "62209d30b2c6f0392dc9b2ac",
+        "657bf2415a7d8d0c4d2b4a93"
+    ],
+    "attachments": []
+}

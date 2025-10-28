@@ -1,0 +1,57 @@
+{
+    "id": 32,
+    "no": 32,
+    "company": {
+        "unfNo": "85049139",
+        "name": "西歐凸股份有限公司",
+        "addr": "台中市西屯區朝富路213號24樓之7",
+        "prn": "張三河"
+    },
+    "name": "造橋鄉平安段640地號太陽光電案場",
+    "addr": "苗栗縣三義鄉鯉魚潭村13鄰三櫃7號",
+    "eqpm_kind": "TS60-AMH-380H1",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.38,
+    "eqpm_num": 1188,
+    "eqpm_cap_tot": 451.44,
+    "township": "造橋鄉",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "造橋鄉平安段640地號",
+    "land_area": "4,461.49",
+    "use_part": "6-山坡地保育區",
+    "appl_use_area": "4,461.49",
+    "land_user_ct": "19-特定目的事業用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "2-營運中",
+    "remark": "",
+    "position": {
+        "x": 24.64956,
+        "y": 120.863209,
+        "coordinates": [
+            24.64956,
+            120.863209
+        ],
+        "type": "Point"
+    },
+    "waterId": "62afd70f718da35015f8b962",
+    "visitPdf": "62209a69b2c6f0392dc9a94f",
+    "visitPhotos": [
+        "6222e39cb2c6f0392dca5062",
+        "6222e39db2c6f0392dca5078",
+        "6222e39eb2c6f0392dca508a",
+        "6222e39eb2c6f0392dca50a2",
+        "6222e39fb2c6f0392dca50ba",
+        "6222e3a0b2c6f0392dca50d0"
+    ],
+    "plans": [
+        "6220a061b2c6f0392dc9ba64",
+        "63fea3ec58abb06d576d74c9"
+    ],
+    "attachments": [
+        "62b40276718da35015f8c3fa",
+        "62b405da718da35015f8c3fc",
+        "62b405da718da35015f8c3fe",
+        "62b405da718da35015f8c400"
+    ]
+}

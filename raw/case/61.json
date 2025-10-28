@@ -1,0 +1,43 @@
+{
+    "id": 61,
+    "no": 60,
+    "company": {
+        "unfNo": "82860230",
+        "name": "日昇電能產業股份有限公司",
+        "addr": "苗栗市福麗里民族路157號5樓",
+        "prn": "張享珅"
+    },
+    "name": "苗栗市南勢坑段下南勢坑小段726-53地號太陽光電案場",
+    "addr": "苗栗縣公館鄉中義村忠義179號",
+    "eqpm_kind": "AUO PM060MH7 380W",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.38,
+    "eqpm_num": 2497,
+    "eqpm_cap_tot": 948.86,
+    "township": "苗栗市",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "苗栗市南勢坑段下南勢坑小段726-53地號",
+    "land_area": "11222.00",
+    "use_part": "6-山坡地保育區",
+    "appl_use_area": "11222.00",
+    "land_user_ct": "19-特定目的事業用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "1-施工中",
+    "position": {
+        "x": 24.58259,
+        "y": 120.80624,
+        "coordinates": [
+            24.58259,
+            120.80624
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "6273ae95b9e803672bc6ac7e",
+        "63b78448dd15ae48674b4303",
+        "6462e9a105cbbb5403af8c68"
+    ],
+    "attachments": []
+}

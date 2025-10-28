@@ -1,0 +1,605 @@
+{
+    "total": 155,
+    "resources": [
+        {
+            "id": 77,
+            "no": 76,
+            "name": "銅鑼鄉東田洋段448-2地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "42973912",
+                "name": "康信開發有限公司",
+                "addr": "屏東縣竹田鄉鳳明村鳳安路18巷123號1樓",
+                "prn": "林更岳"
+            },
+            "township": "銅鑼鄉",
+            "inCity": true,
+            "existedBio": false,
+            "position": {
+                "x": 24.47895,
+                "y": 120.78828,
+                "coordinates": [
+                    24.47895,
+                    120.78828
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 78,
+            "no": 77,
+            "name": "通霄鎮通南段430-2、430-3、430-10地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "54737359",
+                "name": "永業能源有限公司",
+                "addr": "新北市新莊區中正路694巷35號8樓",
+                "prn": "曾楹蘇"
+            },
+            "township": "通霄鎮",
+            "inCity": true,
+            "existedBio": false,
+            "position": {
+                "x": 24.47905,
+                "y": 120.67919,
+                "coordinates": [
+                    24.47905,
+                    120.67919
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 79,
+            "no": 78,
+            "name": "後龍鎮新港段埔頂小段185-1、215、216地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "50794309",
+                "name": "太頂綠能股份有限公司",
+                "addr": "臺北市信義區忠孝東路5段508號11樓之3",
+                "prn": "Phuan Ling Fong"
+            },
+            "township": "後龍鎮",
+            "inCity": true,
+            "existedBio": false,
+            "position": {
+                "x": 24.61861,
+                "y": 120.82527,
+                "coordinates": [
+                    24.61861,
+                    120.82527
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 80,
+            "no": 79,
+            "name": "後龍鎮新港段埔頂小段214地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "50794309",
+                "name": "太頂綠能股份有限公司",
+                "addr": "臺北市信義區忠孝東路5段508號11樓之3",
+                "prn": "Phuan Ling Fong"
+            },
+            "township": "後龍鎮",
+            "inCity": true,
+            "existedBio": true,
+            "position": {
+                "x": 24.61838,
+                "y": 120.82484,
+                "coordinates": [
+                    24.61838,
+                    120.82484
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 81,
+            "no": 80,
+            "name": "後龍鎮新港段埔頂小段185-4、187-6、187-9地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "50794309",
+                "name": "太頂綠能股份有限公司",
+                "addr": "臺北市信義區忠孝東路5段508號11樓之3",
+                "prn": "Phuan Ling Fong"
+            },
+            "township": "後龍鎮",
+            "inCity": true,
+            "existedBio": false,
+            "position": {
+                "x": 24.61812,
+                "y": 120.82508,
+                "coordinates": [
+                    24.61812,
+                    120.82508
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 82,
+            "no": 81,
+            "name": "後龍鎮新港段埔頂小段179、181地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "50794309",
+                "name": "太頂綠能股份有限公司",
+                "addr": "臺北市信義區忠孝東路5段508號11樓之3",
+                "prn": "Phuan Ling Fong"
+            },
+            "township": "後龍鎮",
+            "inCity": true,
+            "existedBio": false,
+            "position": {
+                "x": 24.6178,
+                "y": 120.82583,
+                "coordinates": [
+                    24.6178,
+                    120.82583
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 83,
+            "no": 82,
+            "name": "後龍鎮苦苓腳段1509-2地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "50794309",
+                "name": "太頂綠能股份有限公司",
+                "addr": "臺北市信義區忠孝東路5段508號11樓之3",
+                "prn": "Phuan Ling Fong"
+            },
+            "township": "後龍鎮",
+            "inCity": true,
+            "existedBio": false,
+            "position": {
+                "x": 24.6186,
+                "y": 120.79625,
+                "coordinates": [
+                    24.6186,
+                    120.79625
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 84,
+            "no": 83,
+            "name": "後龍鎮新港段埔頂小段211-2地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "83719485",
+                "name": "磐軒股份有限公司",
+                "addr": "臺中市西屯區港尾里中清路三段97號",
+                "prn": "廖日以"
+            },
+            "township": "後龍鎮",
+            "inCity": true,
+            "existedBio": false,
+            "position": {
+                "x": 24.61757,
+                "y": 120.82428,
+                "coordinates": [
+                    24.61757,
+                    120.82428
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 85,
+            "no": 84,
+            "name": "後龍鎮新港段埔頂小段1071地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "83539168",
+                "name": "太旭綠能股份有限公司",
+                "addr": "臺北市大安區大安路1段31巷41號1樓",
+                "prn": "鄭旭捷"
+            },
+            "township": "後龍鎮",
+            "inCity": true,
+            "existedBio": false,
+            "position": {
+                "x": 24.615,
+                "y": 120.82775,
+                "coordinates": [
+                    24.615,
+                    120.82775
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 86,
+            "no": 85,
+            "name": "後龍鎮新港段埔頂小段143-2地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "83539168",
+                "name": "太旭綠能股份有限公司",
+                "addr": "臺北市大安區大安路1段31巷41號1樓",
+                "prn": "鄭旭捷"
+            },
+            "township": "後龍鎮",
+            "inCity": true,
+            "existedBio": false,
+            "position": {
+                "x": 24.61569,
+                "y": 120.82726,
+                "coordinates": [
+                    24.61569,
+                    120.82726
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 87,
+            "no": 86,
+            "name": "後龍鎮新港段埔頂小段1137地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "83539168",
+                "name": "太旭綠能股份有限公司",
+                "addr": "臺北市大安區大安路1段31巷41號1樓",
+                "prn": "鄭旭捷"
+            },
+            "township": "後龍鎮",
+            "inCity": true,
+            "existedBio": false,
+            "position": {
+                "x": 24.61619,
+                "y": 120.8258,
+                "coordinates": [
+                    24.61619,
+                    120.8258
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 88,
+            "no": 87,
+            "name": "後龍鎮新港段埔頂小段164、164-3地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "83539168",
+                "name": "太旭綠能股份有限公司",
+                "addr": "臺北市大安區大安路1段31巷41號1樓",
+                "prn": "鄭旭捷"
+            },
+            "township": "後龍鎮",
+            "inCity": true,
+            "existedBio": false,
+            "position": {
+                "x": 24.61749,
+                "y": 120.82674,
+                "coordinates": [
+                    24.61749,
+                    120.82674
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 89,
+            "no": 88,
+            "name": "後龍鎮新港段埔頂小段184-1地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "83539168",
+                "name": "太旭綠能股份有限公司",
+                "addr": "臺北市大安區大安路1段31巷41號1樓",
+                "prn": "鄭旭捷"
+            },
+            "township": "後龍鎮",
+            "inCity": true,
+            "existedBio": false,
+            "position": {
+                "x": 24.61872,
+                "y": 120.82576,
+                "coordinates": [
+                    24.61872,
+                    120.82576
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 90,
+            "no": 89,
+            "name": "後龍鎮新港段埔頂小段184地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "83539168",
+                "name": "太旭綠能股份有限公司",
+                "addr": "臺北市大安區大安路1段31巷41號1樓",
+                "prn": "鄭旭捷"
+            },
+            "township": "後龍鎮",
+            "inCity": true,
+            "existedBio": false,
+            "position": {
+                "x": 24.61839,
+                "y": 120.82617,
+                "coordinates": [
+                    24.61839,
+                    120.82617
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 91,
+            "no": 90,
+            "name": "後龍鎮新港段埔頂小段145、146地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "83539168",
+                "name": "太旭綠能股份有限公司",
+                "addr": "臺北市大安區大安路1段31巷41號1樓",
+                "prn": "鄭旭捷"
+            },
+            "township": "後龍鎮",
+            "inCity": true,
+            "existedBio": false,
+            "position": {
+                "x": 24.61704,
+                "y": 120.82715,
+                "coordinates": [
+                    24.61704,
+                    120.82715
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 92,
+            "no": 91,
+            "name": "後龍鎮新港段埔頂小段146-1、147地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "83539168",
+                "name": "太旭綠能股份有限公司",
+                "addr": "臺北市大安區大安路1段31巷41號1樓",
+                "prn": "鄭旭捷"
+            },
+            "township": "後龍鎮",
+            "inCity": true,
+            "existedBio": false,
+            "position": {
+                "x": 24.61736,
+                "y": 120.82725,
+                "coordinates": [
+                    24.61736,
+                    120.82725
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 93,
+            "no": 92,
+            "name": "後龍鎮新港段埔頂小段167-6地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "83539168",
+                "name": "太旭綠能股份有限公司",
+                "addr": "臺北市大安區大安路1段31巷41號1樓",
+                "prn": "鄭旭捷"
+            },
+            "township": "後龍鎮",
+            "inCity": true,
+            "existedBio": false,
+            "position": {
+                "x": 24.61647,
+                "y": 120.82646,
+                "coordinates": [
+                    24.61647,
+                    120.82646
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 94,
+            "no": 93,
+            "name": "後龍鎮新港段埔頂小段167地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "83539168",
+                "name": "太旭綠能股份有限公司",
+                "addr": "臺北市大安區大安路1段31巷41號1樓",
+                "prn": "鄭旭捷"
+            },
+            "township": "後龍鎮",
+            "inCity": true,
+            "existedBio": false,
+            "position": {
+                "x": 24.61674,
+                "y": 120.82652,
+                "coordinates": [
+                    24.61674,
+                    120.82652
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 95,
+            "no": 94,
+            "name": "後龍鎮新港段埔頂小段1141、1142地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "83539168",
+                "name": "太旭綠能股份有限公司",
+                "addr": "臺北市大安區大安路1段31巷41號1樓",
+                "prn": "鄭旭捷"
+            },
+            "township": "後龍鎮",
+            "inCity": true,
+            "existedBio": false,
+            "position": {
+                "x": 24.61547,
+                "y": 120.82531,
+                "coordinates": [
+                    24.61547,
+                    120.82531
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 96,
+            "no": 95,
+            "name": "後龍鎮新港段埔頂小段1236地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "05072925",
+                "name": "中租迪和股份有限公司",
+                "addr": "台北市內湖區瑞光路362號8樓至12樓",
+                "prn": "陳鳳龍"
+            },
+            "township": "後龍鎮",
+            "inCity": true,
+            "existedBio": false,
+            "position": {
+                "x": 24.6173,
+                "y": 120.82129,
+                "coordinates": [
+                    24.6173,
+                    120.82129
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 97,
+            "no": 96,
+            "name": "苗栗市福安段915地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "83539168",
+                "name": "太旭綠能股份有限公司",
+                "addr": "臺北市大安區大安路1段31巷41號1樓",
+                "prn": "鄭旭捷"
+            },
+            "township": "苗栗市",
+            "inCity": true,
+            "existedBio": false,
+            "position": {
+                "x": 24.58396,
+                "y": 120.829,
+                "coordinates": [
+                    24.58396,
+                    120.829
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 98,
+            "no": 97,
+            "name": "苗栗市福安段916地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "83539168",
+                "name": "太旭綠能股份有限公司",
+                "addr": "臺北市大安區大安路1段31巷41號1樓",
+                "prn": "鄭旭捷"
+            },
+            "township": "苗栗市",
+            "inCity": true,
+            "existedBio": false,
+            "position": {
+                "x": 24.58373,
+                "y": 120.82894,
+                "coordinates": [
+                    24.58373,
+                    120.82894
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 99,
+            "no": 98,
+            "name": "苗栗市嘉盛段1429地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "83539168",
+                "name": "太旭綠能股份有限公司",
+                "addr": "臺北市大安區大安路1段31巷41號1樓",
+                "prn": "鄭旭捷"
+            },
+            "township": "苗栗市",
+            "inCity": true,
+            "existedBio": false,
+            "position": {
+                "x": 24.57942,
+                "y": 120.82908,
+                "coordinates": [
+                    24.57942,
+                    120.82908
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 100,
+            "no": 99,
+            "name": "苗栗市嘉盛段1430地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "83539168",
+                "name": "太旭綠能股份有限公司",
+                "addr": "臺北市大安區大安路1段31巷41號1樓",
+                "prn": "鄭旭捷"
+            },
+            "township": "苗栗市",
+            "inCity": true,
+            "existedBio": false,
+            "position": {
+                "x": 24.57915,
+                "y": 120.82898,
+                "coordinates": [
+                    24.57915,
+                    120.82898
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 101,
+            "no": 100,
+            "name": "苗栗市嘉盛段1423地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "83539168",
+                "name": "太旭綠能股份有限公司",
+                "addr": "臺北市大安區大安路1段31巷41號1樓",
+                "prn": "鄭旭捷"
+            },
+            "township": "苗栗市",
+            "inCity": true,
+            "existedBio": false,
+            "position": {
+                "x": 24.57965,
+                "y": 120.82943,
+                "coordinates": [
+                    24.57965,
+                    120.82943
+                ],
+                "type": "Point"
+            }
+        }
+    ]
+}

@@ -1,0 +1,41 @@
+{
+    "id": 57,
+    "no": 56,
+    "company": {
+        "unfNo": "54337620",
+        "name": "瑞寶投資有限公司",
+        "addr": "新北市新莊區新泰路305巷33號",
+        "prn": "李艷華"
+    },
+    "name": "頭份市濫坑段325-3、326-4、338-1、812-6地號太陽光電案場",
+    "addr": "嘉義縣大林鎮蘭州街6號",
+    "eqpm_kind": "0.33KW模組",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.33,
+    "eqpm_num": 3683,
+    "eqpm_cap_tot": 1215.39,
+    "township": "頭份市",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "頭份市濫坑段325-3、326-4、338-1、812-6地號",
+    "land_area": "10638",
+    "use_part": "6-山坡地保育區",
+    "appl_use_area": "10638",
+    "land_user_ct": "5-農牧用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "1-施工中",
+    "position": {
+        "x": 24.63018,
+        "y": 120.88681,
+        "coordinates": [
+            24.63018,
+            120.88681
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "62731a79b9e803672bc6aa96"
+    ],
+    "attachments": []
+}

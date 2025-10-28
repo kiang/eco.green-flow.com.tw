@@ -1,0 +1,41 @@
+{
+    "id": 6,
+    "no": 6,
+    "company": {
+        "unfNo": "50794309",
+        "name": "太頂綠能股份有限公司",
+        "addr": "臺北市信義區忠孝東路5段508號11樓之3",
+        "prn": "Phuan Ling Fong"
+    },
+    "name": "後龍鎮龍坑段658、658-2地號太陽光電案場",
+    "addr": "382H Pasir Panjan Road、Juluca、Singapore(117436)",
+    "eqpm_kind": "AUO-PM060MW4_330",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.33,
+    "eqpm_num": 4336,
+    "eqpm_cap_tot": 1430.88,
+    "township": "後龍鎮",
+    "inCity": false,
+    "existedBio": true,
+    "f_land_nbr": "後龍鎮龍坑段658、658-2地號",
+    "land_area": "11901",
+    "use_part": "一般農業區",
+    "appl_use_area": "11901",
+    "land_user_ct": "特定目的事業用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "2-營運中",
+    "position": {
+        "x": 24.593305,
+        "y": 120.788894,
+        "coordinates": [
+            24.593305,
+            120.788894
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "62209befb2c6f0392dc9ac18"
+    ],
+    "attachments": []
+}

@@ -1,0 +1,43 @@
+{
+    "id": 44,
+    "no": 44,
+    "company": {
+        "unfNo": "50970608",
+        "name": "茂群能源股份有限公司",
+        "addr": "新北市深坑區北深路3段248號6樓",
+        "prn": "葉正賢"
+    },
+    "name": "苗栗市南勢坑段下南勢坑小段153-5、153-209、153-210、153-205、153-204、153-213、153-212地號太陽光電案場",
+    "addr": "宜蘭縣頭城鎮武營路65號",
+    "eqpm_kind": "XS60CA-345W",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.345,
+    "eqpm_num": 4848,
+    "eqpm_cap_tot": 1672.56,
+    "township": "苗栗市",
+    "inCity": false,
+    "existedBio": true,
+    "f_land_nbr": "苗栗市南勢坑段下南勢坑小段153-5、153-209、153-210、153-205、153-204、153-213、153-212地號",
+    "land_area": "19571",
+    "use_part": "山坡地保育區",
+    "appl_use_area": "19571",
+    "land_user_ct": "19-特定目的事業用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "1-施工中",
+    "remark": "",
+    "position": {
+        "x": 24.571287,
+        "y": 120.806788,
+        "coordinates": [
+            24.571287,
+            120.806788
+        ],
+        "type": "Point"
+    },
+    "waterId": "6222eae3b2c6f0392dca5c47",
+    "visitPhotos": [],
+    "plans": [
+        "6220a322b2c6f0392dc9c216"
+    ],
+    "attachments": []
+}

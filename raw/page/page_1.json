@@ -1,0 +1,605 @@
+{
+    "total": 155,
+    "resources": [
+        {
+            "id": 26,
+            "no": 26,
+            "name": "造橋鄉大潭段892地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "42864689",
+                "name": "育渲投資有限公司",
+                "addr": "台北市文山區木柵路二段109巷100弄50號4樓",
+                "prn": "杜念軒"
+            },
+            "township": "造橋鄉",
+            "inCity": false,
+            "existedBio": false,
+            "position": {
+                "x": 24.629512,
+                "y": 120.822337,
+                "coordinates": [
+                    24.629512,
+                    120.822337
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 27,
+            "no": 27,
+            "name": "後龍鎮過港段608-3、608-15地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "45891858",
+                "name": "兆飛鴻有限公司",
+                "addr": "台南市安平區永華十一街17巷25號7樓之2",
+                "prn": "杜鎧兆"
+            },
+            "township": "後龍鎮",
+            "inCity": false,
+            "existedBio": false,
+            "position": {
+                "x": 24.578071,
+                "y": 120.711912,
+                "coordinates": [
+                    24.578071,
+                    120.711912
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 28,
+            "no": 28,
+            "name": "頭份市觀音段301、320、320-1地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "50960572",
+                "name": "東信創新能源有限公司",
+                "addr": "屏東縣屏東市清寧街227號",
+                "prn": "羅惠真"
+            },
+            "township": "頭份市",
+            "inCity": false,
+            "existedBio": false,
+            "position": {
+                "x": 24.702678,
+                "y": 120.94197,
+                "coordinates": [
+                    24.702678,
+                    120.94197
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 29,
+            "no": 29,
+            "name": "頭份市興埔段91、126地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "85062414",
+                "name": "太鼎綠能股份有限公司",
+                "addr": "臺北市信義區松高路1號10樓之1",
+                "prn": "楊晨欣"
+            },
+            "township": "頭份市",
+            "inCity": false,
+            "existedBio": false,
+            "position": {
+                "x": 24.705555,
+                "y": 120.944735,
+                "coordinates": [
+                    24.705555,
+                    120.944735
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 30,
+            "no": 30,
+            "name": "銅鑼鄉東田洋段596、596-14、596-15、596-16、596-17地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "05072925",
+                "name": "中租迪和股份有限公司",
+                "addr": "臺北市內湖區瑞光路362號8樓至12樓",
+                "prn": "陳鳳龍"
+            },
+            "township": "銅鑼鄉",
+            "inCity": false,
+            "existedBio": false,
+            "position": {
+                "x": 24.476792,
+                "y": 120.789944,
+                "coordinates": [
+                    24.476792,
+                    120.789944
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 31,
+            "no": 31,
+            "name": "造橋鄉新潭內段366、367、368、369、370、371、374、376、378、379、380、381、382地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "53971594",
+                "name": "亞沃國際開發股份有限公司",
+                "addr": "臺北市中正區延平南路38號10樓",
+                "prn": "薛志強"
+            },
+            "township": "造橋鄉",
+            "inCity": false,
+            "existedBio": true,
+            "position": {
+                "x": 24.650599,
+                "y": 120.836575,
+                "coordinates": [
+                    24.650599,
+                    120.836575
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 32,
+            "no": 32,
+            "name": "造橋鄉平安段640地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "85049139",
+                "name": "西歐凸股份有限公司",
+                "addr": "台中市西屯區朝富路213號24樓之7",
+                "prn": "張三河"
+            },
+            "township": "造橋鄉",
+            "inCity": false,
+            "existedBio": false,
+            "position": {
+                "x": 24.64956,
+                "y": 120.863209,
+                "coordinates": [
+                    24.64956,
+                    120.863209
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 33,
+            "no": 33,
+            "name": "後龍鎮灣瓦段444地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "53971594",
+                "name": "亞沃國際開發股份有限公司",
+                "addr": "臺北市中正區延平南路38號10樓",
+                "prn": "薛志強"
+            },
+            "township": "後龍鎮",
+            "inCity": false,
+            "existedBio": false,
+            "position": {
+                "x": 24.579189,
+                "y": 120.74581,
+                "coordinates": [
+                    24.579189,
+                    120.74581
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 34,
+            "no": 34,
+            "name": "後龍鎮龍坑段749地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "50794309",
+                "name": "太頂綠能股份有限公司",
+                "addr": "臺北市信義區忠孝東路5段508號11樓之3",
+                "prn": "Phuan Ling Fong"
+            },
+            "township": "後龍鎮",
+            "inCity": false,
+            "existedBio": true,
+            "position": {
+                "x": 24.588758,
+                "y": 120.790548,
+                "coordinates": [
+                    24.588758,
+                    120.790548
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 35,
+            "no": 35,
+            "name": "頭份市興埔段526、529、530地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "54075196",
+                "name": "陽光花園科技股份有限公司",
+                "addr": "台南市仁德區文華路三段428巷168號",
+                "prn": "陶百群"
+            },
+            "township": "頭份市",
+            "inCity": false,
+            "existedBio": false,
+            "position": {
+                "x": 24.707908,
+                "y": 120.935465,
+                "coordinates": [
+                    24.707908,
+                    120.935465
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 36,
+            "no": 36,
+            "name": "通霄鎮內湖西段686、689、691、687地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "69425713",
+                "name": "普登銅鑼太陽能企業股份有限公司",
+                "addr": "新北市汐止區大同路一段239號9樓之6",
+                "prn": "鍾智友"
+            },
+            "township": "通霄鎮",
+            "inCity": false,
+            "existedBio": true,
+            "position": {
+                "x": 24.498092,
+                "y": 120.701992,
+                "coordinates": [
+                    24.498092,
+                    120.701992
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 37,
+            "no": 37,
+            "name": "苑裡鎮苑裡坑段水柳坡小段185、185-3、186-1、187、188、189地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "69425713",
+                "name": "普登銅鑼太陽能企業股份有限公司",
+                "addr": "新北市汐止區大同路一段239號9樓之6",
+                "prn": "鍾智友"
+            },
+            "township": "苑裡鎮",
+            "inCity": false,
+            "existedBio": true,
+            "position": {
+                "x": 24.4341,
+                "y": 120.693955,
+                "coordinates": [
+                    24.4341,
+                    120.693955
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 38,
+            "no": 38,
+            "name": "後龍鎮苦苓腳段40、40-5、40-11、40-13、40-14、41、44-1、94-122、94-123地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "69425713",
+                "name": "普登銅鑼太陽能企業股份有限公司",
+                "addr": "新北市汐止區大同路一段239號9樓之6",
+                "prn": "鍾智友"
+            },
+            "township": "後龍鎮",
+            "inCity": false,
+            "existedBio": false,
+            "position": {
+                "x": 24.642475,
+                "y": 120.822903,
+                "coordinates": [
+                    24.642475,
+                    120.822903
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 39,
+            "no": 39,
+            "name": "三義鄉雙草湖段12-1地號(重劃後：新雙湖段132地號)太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "24710683",
+                "name": "普晴科技實業有限公司",
+                "addr": "桃園市龜山區復興二路75巷51號",
+                "prn": "鍾智中"
+            },
+            "township": "三義鄉",
+            "inCity": false,
+            "existedBio": false,
+            "position": {
+                "x": 24.432689,
+                "y": 120.774176,
+                "coordinates": [
+                    24.432689,
+                    120.774176
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 40,
+            "no": 40,
+            "name": "通霄鎮新埔段156、386地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "45071042",
+                "name": "誠新光電股份有限公司",
+                "addr": "屏東縣長治鄉中興路560之5號1樓",
+                "prn": "潘玉美"
+            },
+            "township": "通霄鎮",
+            "inCity": false,
+            "existedBio": false,
+            "position": {
+                "x": 24.546706,
+                "y": 120.702615,
+                "coordinates": [
+                    24.546706,
+                    120.702615
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 41,
+            "no": 41,
+            "name": "竹南鎮新崎頂段303地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "24923905",
+                "name": "兆明升股份有限公司",
+                "addr": "彰化縣芳苑鄉漢寶村成功路128號1樓",
+                "prn": "杜鎧兆"
+            },
+            "township": "竹南鎮",
+            "inCity": false,
+            "existedBio": false,
+            "position": {
+                "x": 24.717076,
+                "y": 120.866272,
+                "coordinates": [
+                    24.717076,
+                    120.866272
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 42,
+            "no": 42,
+            "name": "頭屋鄉二岡坪段二岡坪小段403-3、403-4、418地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "50794309",
+                "name": "太頂綠能股份有限公司",
+                "addr": "臺北市信義區忠孝東路5段508號11樓之3",
+                "prn": "Phuan Ling Fong"
+            },
+            "township": "頭屋鄉",
+            "inCity": false,
+            "existedBio": true,
+            "position": {
+                "x": 24.56281,
+                "y": 120.84905,
+                "coordinates": [
+                    24.56281,
+                    120.84905
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 43,
+            "no": 43,
+            "name": "頭份市濫坑段156-16地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "58484926",
+                "name": "千陽企業有限公司",
+                "addr": "基隆市暖暖區東勢街26巷119號7樓",
+                "prn": "高堃榮"
+            },
+            "township": "頭份市",
+            "inCity": false,
+            "existedBio": false,
+            "position": {
+                "x": 24.63794,
+                "y": 120.88949,
+                "coordinates": [
+                    24.63794,
+                    120.88949
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 44,
+            "no": 44,
+            "name": "苗栗市南勢坑段下南勢坑小段153-5、153-209、153-210、153-205、153-204、153-213、153-212地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "50970608",
+                "name": "茂群能源股份有限公司",
+                "addr": "新北市深坑區北深路3段248號6樓",
+                "prn": "葉正賢"
+            },
+            "township": "苗栗市",
+            "inCity": false,
+            "existedBio": true,
+            "position": {
+                "x": 24.571287,
+                "y": 120.806788,
+                "coordinates": [
+                    24.571287,
+                    120.806788
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 45,
+            "no": 45,
+            "name": "後龍鎮過港段448-2、448-3地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "45891858",
+                "name": "兆飛鴻有限公司",
+                "addr": "台南市安平區永華十一街17巷25號7樓之2",
+                "prn": "杜鎧兆"
+            },
+            "township": "後龍鎮",
+            "inCity": false,
+            "existedBio": false,
+            "position": {
+                "x": 24.57329,
+                "y": 120.71783,
+                "coordinates": [
+                    24.57329,
+                    120.71783
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 46,
+            "no": 46,
+            "name": "造橋鄉新潭內段88、89地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "85058328",
+                "name": "智慧昀股份有限公司",
+                "addr": "台中市南屯區保安7街30號",
+                "prn": "許俊吉"
+            },
+            "township": "造橋鄉",
+            "inCity": false,
+            "existedBio": false,
+            "position": {
+                "x": 24.65816,
+                "y": 120.83842,
+                "coordinates": [
+                    24.65816,
+                    120.83842
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 47,
+            "no": 47,
+            "name": "公館鄉福東段224、225、226地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "85054456",
+                "name": "碳井能源有限公司",
+                "addr": "台中市西區昇平里福人街142號5樓之10",
+                "prn": "楊淑芬"
+            },
+            "township": "公館鄉",
+            "inCity": false,
+            "existedBio": true,
+            "position": {
+                "x": 24.46875,
+                "y": 120.83586,
+                "coordinates": [
+                    24.46875,
+                    120.83586
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 48,
+            "no": 48,
+            "name": "後龍鎮龍坑段26地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "05072925",
+                "name": "中租迪和股份有限公司",
+                "addr": "台北市內湖區瑞光路362號8樓至12樓",
+                "prn": "陳鳳龍"
+            },
+            "township": "後龍鎮",
+            "inCity": false,
+            "existedBio": false,
+            "position": {
+                "x": 24.59633,
+                "y": 120.78021,
+                "coordinates": [
+                    24.59633,
+                    120.78021
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 49,
+            "no": 49,
+            "name": "苗栗市聯大段1994、2042地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "50794309",
+                "name": "太頂綠能股份有限公司",
+                "addr": "臺北市信義區忠孝東路5段508號11樓之3",
+                "prn": "Phuan Ling Fong"
+            },
+            "township": "苗栗市",
+            "inCity": false,
+            "existedBio": true,
+            "position": {
+                "x": 24.533671,
+                "y": 120.798629,
+                "coordinates": [
+                    24.533671,
+                    120.798629
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "id": 50,
+            "no": 50,
+            "name": "造橋鄉龍昇段217地號太陽光電案場",
+            "f_prn_name": null,
+            "company": {
+                "unfNo": "24923905",
+                "name": "兆明升股份有限公司",
+                "addr": "彰化縣芳苑鄉漢寶村成功路128號1樓",
+                "prn": "杜鎧兆"
+            },
+            "township": "造橋鄉",
+            "inCity": false,
+            "existedBio": false,
+            "position": {
+                "x": 24.64427,
+                "y": 120.8309,
+                "coordinates": [
+                    24.64427,
+                    120.8309
+                ],
+                "type": "Point"
+            }
+        }
+    ]
+}

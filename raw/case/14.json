@@ -1,0 +1,42 @@
+{
+    "id": 14,
+    "no": 14,
+    "company": {
+        "unfNo": "85062414",
+        "name": "太鼎綠能股份有限公司",
+        "addr": "臺北市信義區松高路1號10樓之1",
+        "prn": "楊晨欣"
+    },
+    "name": "頭份市興埔段205-1、205-2地號太陽光電案場",
+    "addr": "臺北市信義區景心里20鄰松智路30號二樓",
+    "eqpm_kind": "URE-D7M320H7A",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.32,
+    "eqpm_num": 4484,
+    "eqpm_cap_tot": 1434.88,
+    "township": "頭份市",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "頭份市興埔段205-1、205-2地號",
+    "land_area": "12369.81",
+    "use_part": "6-山坡地保育區",
+    "appl_use_area": "12369.81",
+    "land_user_ct": "特定目的事業用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "2-營運中",
+    "position": {
+        "x": 24.707331,
+        "y": 120.937742,
+        "coordinates": [
+            24.707331,
+            120.937742
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "62209ce4b2c6f0392dc9b135",
+        "657bf28b5a7d8d0c4d2b4b56"
+    ],
+    "attachments": []
+}

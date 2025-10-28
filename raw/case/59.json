@@ -1,0 +1,42 @@
+{
+    "id": 59,
+    "no": 58,
+    "company": {
+        "unfNo": "82935751",
+        "name": "洪興能源開發有限公司",
+        "addr": "新北市新莊區中華路2段294號",
+        "prn": "吳國榮"
+    },
+    "name": "通霄鎮土城段891-4地號太陽光電案場",
+    "addr": "新北市新莊區中華路2段294號",
+    "eqpm_kind": "預計配置455W模組",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.455,
+    "eqpm_num": 747,
+    "eqpm_cap_tot": 339.885,
+    "township": "通霄鎮",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "通霄鎮土城段891-4地號",
+    "land_area": "3880.00",
+    "use_part": "6-山坡地保育區",
+    "appl_use_area": "3880.00",
+    "land_user_ct": "5-農牧用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "1-施工中",
+    "position": {
+        "x": 24.45157,
+        "y": 120.712,
+        "coordinates": [
+            24.45157,
+            120.712
+        ],
+        "type": "Point"
+    },
+    "waterId": "62afd7d8718da35015f8b96e",
+    "visitPhotos": [],
+    "plans": [
+        "627324f5b9e803672bc6ab94"
+    ],
+    "attachments": []
+}

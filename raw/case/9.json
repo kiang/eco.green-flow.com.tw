@@ -1,0 +1,42 @@
+{
+    "id": 9,
+    "no": 9,
+    "company": {
+        "unfNo": "43832594",
+        "name": "惠捷顧問股份有限公司",
+        "addr": "台北市信義區松智路30號",
+        "prn": "林麗珍"
+    },
+    "name": "苑裡鎮南勢林坑段1061、1068地號太陽光電案場",
+    "addr": "台北市信義區松智路30號",
+    "eqpm_kind": "URE-D2K340H7A",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.34,
+    "eqpm_num": 5712,
+    "eqpm_cap_tot": 1942.08,
+    "township": "苑裡鎮",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "苑裡鎮南勢林坑段1061、1068 地號",
+    "land_area": "18683.27",
+    "use_part": "2-一般農業區",
+    "appl_use_area": "18683.27",
+    "land_user_ct": "19-特定目的事業用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "2-營運中",
+    "position": {
+        "x": 24.376766,
+        "y": 120.708633,
+        "coordinates": [
+            24.376766,
+            120.708633
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "62209c5eb2c6f0392dc9ade4",
+        "62209c5eb2c6f0392dc9ae5c"
+    ],
+    "attachments": []
+}

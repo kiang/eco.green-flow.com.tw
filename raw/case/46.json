@@ -1,0 +1,42 @@
+{
+    "id": 46,
+    "no": 46,
+    "company": {
+        "unfNo": "85058328",
+        "name": "智慧昀股份有限公司",
+        "addr": "台中市南屯區保安7街30號",
+        "prn": "許俊吉"
+    },
+    "name": "造橋鄉新潭內段88、89地號太陽光電案場",
+    "addr": "台中市南屯區新富路301號12樓之2",
+    "eqpm_kind": "URE-D1K340H3A",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.34,
+    "eqpm_num": 1416,
+    "eqpm_cap_tot": 481.44,
+    "township": "造橋鄉",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "造橋鄉新潭內段88、89地號",
+    "land_area": "5185.84",
+    "use_part": "6-山坡地保育區",
+    "appl_use_area": "5185.84",
+    "land_user_ct": "19-特定目的事業用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "1-施工中",
+    "remark": "",
+    "position": {
+        "x": 24.65816,
+        "y": 120.83842,
+        "coordinates": [
+            24.65816,
+            120.83842
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "6220a353b2c6f0392dc9c31c"
+    ],
+    "attachments": []
+}

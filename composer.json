@@ -1,0 +1,7 @@
+{
+    "name": "eco/crawler",
+    "description": "Crawler for eco.green-flow.com.tw",
+    "require": {
+        "guzzlehttp/guzzle": "^7.0"
+    }
+}

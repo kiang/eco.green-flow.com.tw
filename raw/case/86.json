@@ -1,0 +1,40 @@
+{
+    "id": 86,
+    "no": 85,
+    "company": {
+        "unfNo": "83539168",
+        "name": "太旭綠能股份有限公司",
+        "addr": "臺北市大安區大安路1段31巷41號1樓",
+        "prn": "鄭旭捷"
+    },
+    "name": "後龍鎮新港段埔頂小段143-2地號太陽光電案場",
+    "addr": "台北市大安區忠孝東路4段162號5樓之5",
+    "eqpm_kind": "CSI CS3W-405PB-AG",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.405,
+    "eqpm_num": 644,
+    "eqpm_cap_tot": 260.82,
+    "township": "後龍鎮",
+    "inCity": true,
+    "existedBio": false,
+    "f_land_nbr": "後龍鎮新港段埔頂小段143-2地號",
+    "land_area": "2391",
+    "appl_use_area": "2391",
+    "land_attr": "2-租用",
+    "curr_sttn": "2-營運中",
+    "position": {
+        "x": 24.61569,
+        "y": 120.82726,
+        "coordinates": [
+            24.61569,
+            120.82726
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "6379e92b1cc2653cbdeebc5d",
+        "657bf4795a7d8d0c4d2b4d74"
+    ],
+    "attachments": []
+}

@@ -1,0 +1,42 @@
+{
+    "id": 65,
+    "no": 64,
+    "company": {
+        "unfNo": "61874309",
+        "name": "存量能源有限公司",
+        "addr": "台中市西屯區朝富路213號24樓之7",
+        "prn": "張三河"
+    },
+    "name": "造橋鄉淡文湖段151、152、153、153-1、154、154-1、154-2、154-3、803-2、803-10、803-11、803-12、803-13地號太陽光電案場",
+    "addr": "苗栗縣三義鄉鯉魚潭村13鄰三櫃7號",
+    "eqpm_kind": "TS60-AMH-380 H1",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.38,
+    "eqpm_num": 3140,
+    "eqpm_cap_tot": 1193.2,
+    "township": "造橋鄉",
+    "inCity": false,
+    "existedBio": true,
+    "f_land_nbr": "造橋鄉淡文湖段151、152、153、153-1、154、154-1、154-2、154-3、803-2、803-10、803-11、803-12、803-13地號",
+    "land_area": "12615",
+    "use_part": "6-山坡地保育區",
+    "appl_use_area": "12615",
+    "land_user_ct": "5-農牧用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "2-營運中",
+    "position": {
+        "x": 24.656,
+        "y": 120.86239,
+        "coordinates": [
+            24.656,
+            120.86239
+        ],
+        "type": "Point"
+    },
+    "waterId": "63a3a913bccccc1c94af6ff5",
+    "visitPhotos": [],
+    "plans": [
+        "635a18283aad3215b59cfc51"
+    ],
+    "attachments": []
+}

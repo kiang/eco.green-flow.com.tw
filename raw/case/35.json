@@ -1,0 +1,46 @@
+{
+    "id": 35,
+    "no": 35,
+    "company": {
+        "unfNo": "54075196",
+        "name": "陽光花園科技股份有限公司",
+        "addr": "台南市仁德區文華路三段428巷168號",
+        "prn": "陶百群"
+    },
+    "name": "頭份市興埔段526、529、530地號太陽光電案場",
+    "addr": "台南市東區和平里1鄰仁和路37號四樓",
+    "eqpm_kind": "CSI\/CS3N-415MS",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.415,
+    "eqpm_num": 2279,
+    "eqpm_cap_tot": 945.785,
+    "township": "頭份市",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "頭份市興埔段526、529、530地號",
+    "land_area": "8334.68",
+    "use_part": "6-山坡地保育區",
+    "appl_use_area": "8334.68",
+    "land_user_ct": "19-特定目的事業用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "3-未施工",
+    "remark": "設備移轉至群捷綠能股份有限公司",
+    "position": {
+        "x": 24.707908,
+        "y": 120.935465,
+        "coordinates": [
+            24.707908,
+            120.935465
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "6220a0f6b2c6f0392dc9bbe9",
+        "662641ab470f740553c7e1ec",
+        "668658db5dc0e827125259dd"
+    ],
+    "attachments": [
+        "67510165e4ae4b0932c19968"
+    ]
+}
