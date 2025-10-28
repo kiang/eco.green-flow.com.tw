@@ -1,0 +1,39 @@
+{
+    "id": 145,
+    "no": 143,
+    "company": {
+        "unfNo": "45071042",
+        "name": "誠新光電股份有限公司",
+        "addr": "屏東縣長治鄉中興路560之5號1樓",
+        "prn": "潘玉美"
+    },
+    "name": "通霄鎮新埔段422-13、429-2、429-5、429-6地號太陽光電案場",
+    "addr": "桃園市桃園區大興西路二段221號2號",
+    "eqpm_kind": "TS54-BMH-400 H1",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.4,
+    "eqpm_num": 1108,
+    "eqpm_cap_tot": 443.2,
+    "township": "通霄鎮",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "通霄鎮新埔段422-13、429-2、429-5、429-6地號",
+    "land_area": "5094",
+    "use_part": "2-一般農業區",
+    "appl_use_area": "5094",
+    "land_user_ct": "5-農牧用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "3-未施工",
+    "position": {
+        "x": 24.551945,
+        "y": 120.702256,
+        "coordinates": [
+            24.551945,
+            120.702256
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [],
+    "attachments": []
+}

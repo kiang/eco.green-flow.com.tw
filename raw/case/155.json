@@ -1,0 +1,42 @@
+{
+    "id": 155,
+    "no": 153,
+    "company": {
+        "unfNo": "59132153",
+        "name": "柏興水電科技有限公司",
+        "addr": "南投縣草屯鎮石川里石川路14-23號2樓",
+        "prn": "洪柏超"
+    },
+    "name": "通霄鎮白沙段1283地號太陽光電案場",
+    "addr": "南投縣草屯鎮石川里石川路14-23號",
+    "eqpm_kind": "茂迪XN72GI-580-B",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.58,
+    "eqpm_num": 166,
+    "eqpm_cap_tot": 96.28,
+    "township": "通霄鎮",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "通霄鎮白沙段1283地號",
+    "land_area": "785",
+    "use_part": "2-一般農業區",
+    "appl_use_area": "487.49",
+    "land_user_ct": "5-農牧用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "3-未施工",
+    "position": {
+        "x": 24.56362,
+        "y": 120.70609,
+        "coordinates": [
+            24.56362,
+            120.70609
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "680ed2d39311117eaf354e5c",
+        "680ed2db9311117eaf354e70"
+    ],
+    "attachments": []
+}

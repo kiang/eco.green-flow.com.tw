@@ -1,0 +1,41 @@
+{
+    "id": 137,
+    "no": 135,
+    "company": {
+        "unfNo": "50892012",
+        "name": "泰來光電有限公司",
+        "addr": "台北市中正區寧波東街1號7樓",
+        "prn": "游淮澤"
+    },
+    "name": "通霄鎮通南段796、797、798地號太陽光電案場",
+    "addr": "台北市中正區寧波東街1號7樓",
+    "eqpm_kind": "URE D2K340H7A",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.34,
+    "eqpm_num": 1404,
+    "eqpm_cap_tot": 477.36,
+    "township": "通霄鎮",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "通霄鎮通南段796、797、798地號",
+    "land_area": "4621.55",
+    "use_part": "6-山坡地保育區",
+    "appl_use_area": "4621.55002",
+    "land_user_ct": "5-農牧用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "1-施工中",
+    "position": {
+        "x": 24.47375,
+        "y": 120.67629,
+        "coordinates": [
+            24.47375,
+            120.67629
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "657bf9ac5a7d8d0c4d2b4dfd"
+    ],
+    "attachments": []
+}

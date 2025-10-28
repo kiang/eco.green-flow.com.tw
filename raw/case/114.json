@@ -1,0 +1,39 @@
+{
+    "id": 114,
+    "no": 113,
+    "company": {
+        "unfNo": "82797053",
+        "name": "以諾工程技術顧問有限公司",
+        "addr": "臺北市南港區園區街3號10樓之2",
+        "prn": "曾國鴻"
+    },
+    "name": "公館鄉鶴子岡段1219-1地號太陽光電案場",
+    "addr": "臺北市南港區園區街3號10樓之2",
+    "eqpm_kind": "XS60CB-320-T",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.32,
+    "eqpm_num": 300,
+    "eqpm_cap_tot": 96,
+    "township": "公館鄉",
+    "inCity": true,
+    "existedBio": false,
+    "f_land_nbr": "公館鄉鶴子岡段1219-1地號",
+    "land_area": "819",
+    "appl_use_area": "819",
+    "land_attr": "2-租用",
+    "curr_sttn": "2-營運中",
+    "position": {
+        "x": 24.51563,
+        "y": 120.83213,
+        "coordinates": [
+            24.51563,
+            120.83213
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "6379e34a1cc2653cbdeea07b"
+    ],
+    "attachments": []
+}

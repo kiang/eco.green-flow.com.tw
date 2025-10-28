@@ -1,0 +1,42 @@
+{
+    "id": 151,
+    "no": 149,
+    "company": {
+        "unfNo": "29162550",
+        "name": "裕電能源股份有限公司",
+        "addr": "新北市新店區中興路三段3號2樓",
+        "prn": "闕源龍"
+    },
+    "name": "苑裡鎮苑坑段359、359-4、359-5地號太陽光電案場",
+    "addr": "桃園市桃園區中埔一街372號10樓",
+    "eqpm_kind": "GTEC-385G8S6A",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.385,
+    "eqpm_num": 4712,
+    "eqpm_cap_tot": 1414.12,
+    "township": "苑裡鎮",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "苑裡鎮苑坑段359、359-4、359-5地號",
+    "land_area": "18500",
+    "use_part": "6-山坡地保育區",
+    "appl_use_area": "18500",
+    "land_user_ct": "5-農牧用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "3-未施工",
+    "position": {
+        "x": 24.45419,
+        "y": 120.67304,
+        "coordinates": [
+            24.45419,
+            120.67304
+        ],
+        "type": "Point"
+    },
+    "waterId": "677b39606f215a47f6649e7f",
+    "visitPhotos": [],
+    "plans": [
+        "677b39576f215a47f6649e18"
+    ],
+    "attachments": []
+}

@@ -1,0 +1,41 @@
+{
+    "id": 157,
+    "no": 155,
+    "company": {
+        "unfNo": "85071265",
+        "name": "日元太陽能股份有限公司",
+        "addr": "桃園市桃園區同安里新埔六街99號19樓",
+        "prn": "蔡忠志"
+    },
+    "name": "頭屋鄉頭屋段15、15-1、15-2、15-3、16、912-5、912-16地號太陽光電案場",
+    "addr": "新北市泰山區山腳里美寧街57巷38號",
+    "eqpm_kind": "DBK455H7A",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.455,
+    "eqpm_num": 1098,
+    "eqpm_cap_tot": 499.59,
+    "township": "頭屋鄉",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "頭屋鄉頭屋段15、15-1、15-2、15-3、16、912-5、912-16地號",
+    "land_area": "4905",
+    "use_part": "6-山坡地保育區",
+    "appl_use_area": "4905",
+    "land_user_ct": "5-農牧用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "3-未施工",
+    "position": {
+        "x": 24.577126,
+        "y": 120.874793,
+        "coordinates": [
+            24.577126,
+            120.874793
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "685d0c78fb47894168dfa2b4"
+    ],
+    "attachments": []
+}

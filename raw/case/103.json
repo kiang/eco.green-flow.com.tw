@@ -1,0 +1,36 @@
+{
+    "id": 103,
+    "no": 102,
+    "company": {
+        "unfNo": "83536009",
+        "name": "聚能光電有限公司",
+        "addr": "臺北市松山區復興南路1段45號3樓之1",
+        "prn": "古祿榮"
+    },
+    "name": "苗栗市嘉盛段1426地號太陽光電案場",
+    "addr": "臺北市松山區復興南路1段45號3樓之1",
+    "eqpm_cap": 0.315,
+    "eqpm_num": 899,
+    "eqpm_cap_tot": 283.185,
+    "township": "苗栗市",
+    "inCity": true,
+    "existedBio": false,
+    "f_land_nbr": "苗栗市嘉盛段1426地號",
+    "land_area": "2516",
+    "appl_use_area": "2516",
+    "land_attr": "2-租用",
+    "position": {
+        "x": 24.57889,
+        "y": 120.82997,
+        "coordinates": [
+            24.57889,
+            120.82997
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "6379e6231cc2653cbdeeabb1"
+    ],
+    "attachments": []
+}

@@ -1,0 +1,41 @@
+{
+    "id": 125,
+    "no": 123,
+    "company": {
+        "unfNo": "64914163",
+        "name": "晶紘能源有限公司",
+        "addr": "臺中市北屯區文心路三段447號4樓",
+        "prn": "鄭文彰"
+    },
+    "name": "頭份市僑善段416、417、424地號太陽光電案場",
+    "addr": "台北市萬華區青山里11鄰西園路一段128號八樓",
+    "eqpm_kind": "0.41kW高效能模組",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.41,
+    "eqpm_num": 1216,
+    "eqpm_cap_tot": 498.56,
+    "township": "頭份市",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "頭份市僑善段416、417、424地號",
+    "land_area": "4433.55",
+    "use_part": "6-山坡地保育區",
+    "appl_use_area": "4433.55",
+    "land_user_ct": "5-農牧用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "1-施工中",
+    "position": {
+        "x": 24.68636,
+        "y": 120.93826,
+        "coordinates": [
+            24.68636,
+            120.93826
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "63bfecc3c2dae544dd72837b"
+    ],
+    "attachments": []
+}

@@ -1,0 +1,46 @@
+{
+    "id": 133,
+    "no": 131,
+    "company": {
+        "unfNo": "50998492",
+        "name": "普登太陽能企業股份有限公司",
+        "addr": "台北市內湖區基湖路10巷1號五樓",
+        "prn": "李忠良"
+    },
+    "name": "銅鑼鄉竹森太陽光電案場",
+    "addr": "台北市大安區安和路2段88號二十四樓之3",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0,
+    "eqpm_cap_tot": 7197.12,
+    "township": "銅鑼鄉",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "銅鑼鄉竹森段51地號等73筆土地",
+    "land_area": "83222.97",
+    "use_part": "6-山坡地保育區",
+    "appl_use_area": "83222.97",
+    "land_user_ct": "19-特定目的事業用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "1-施工中",
+    "position": {
+        "x": 24.50488,
+        "y": 120.78717,
+        "coordinates": [
+            24.50488,
+            120.78717
+        ],
+        "type": "Point"
+    },
+    "waterId": "6751006ae4ae4b0932c1995b",
+    "visitPhotos": [],
+    "plans": [
+        "6417fb6fc304937a75fc88c6",
+        "6417fb6fc304937a75fc8948",
+        "6417fb6fc304937a75fc89e0",
+        "6417fb6fc304937a75fc8a16",
+        "6417fb6fc304937a75fc8a26",
+        "6417fbb1c304937a75fc8a2c",
+        "687de614170f4d5ffccd6959"
+    ],
+    "attachments": []
+}

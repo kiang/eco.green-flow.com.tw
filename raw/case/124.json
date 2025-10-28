@@ -1,0 +1,41 @@
+{
+    "id": 124,
+    "no": 122,
+    "company": {
+        "unfNo": "56671228",
+        "name": "佳金科技有限公司",
+        "addr": "苗栗縣苗栗市維祥里一四鄰復興路二段212號",
+        "prn": "傅煒均"
+    },
+    "name": "頭份市藤坪段495地號太陽光電案場",
+    "addr": "苗栗縣苗栗市維祥里一四鄰復興路二段212號",
+    "eqpm_kind": "GTEC-345G3S6A",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.345,
+    "eqpm_num": 1448,
+    "eqpm_cap_tot": 499.56,
+    "township": "頭份市",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "頭份市藤坪段495地號",
+    "land_area": "4418.6",
+    "use_part": "6-山坡地保育區",
+    "appl_use_area": "4418.46",
+    "land_user_ct": "5-農牧用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "1-施工中",
+    "position": {
+        "x": 24.63764,
+        "y": 120.88763,
+        "coordinates": [
+            24.63764,
+            120.88763
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "63bfecddc2dae544dd72843c"
+    ],
+    "attachments": []
+}

@@ -1,0 +1,39 @@
+{
+    "id": 101,
+    "no": 100,
+    "company": {
+        "unfNo": "83539168",
+        "name": "太旭綠能股份有限公司",
+        "addr": "臺北市大安區大安路1段31巷41號1樓",
+        "prn": "鄭旭捷"
+    },
+    "name": "苗栗市嘉盛段1423地號太陽光電案場",
+    "addr": "台北市大安區忠孝東路4段162號5樓之5",
+    "eqpm_kind": "Canadian CS3K-320MS",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.32,
+    "eqpm_num": 884,
+    "eqpm_cap_tot": 282.88,
+    "township": "苗栗市",
+    "inCity": true,
+    "existedBio": false,
+    "f_land_nbr": "苗栗市嘉盛段1423地號",
+    "land_area": "2480",
+    "appl_use_area": "2480",
+    "land_attr": "2-租用",
+    "curr_sttn": "2-營運中",
+    "position": {
+        "x": 24.57965,
+        "y": 120.82943,
+        "coordinates": [
+            24.57965,
+            120.82943
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "6379e67d1cc2653cbdeead90"
+    ],
+    "attachments": []
+}

@@ -1,0 +1,39 @@
+{
+    "id": 118,
+    "no": 117,
+    "company": {
+        "unfNo": "83525220",
+        "name": "浩德能源有限公司",
+        "addr": "台南市北區大和里文賢路735巷46號2樓",
+        "prn": "呂唐緯"
+    },
+    "name": "公館鄉五谷岡段933、934地號太陽光電案場",
+    "addr": "台南市北區大和里文賢路735巷46號",
+    "eqpm_kind": "AUO PM060MW6_350",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.35,
+    "eqpm_num": 2154,
+    "eqpm_cap_tot": 753.9,
+    "township": "公館鄉",
+    "inCity": true,
+    "existedBio": false,
+    "f_land_nbr": "公館鄉五谷岡段933、934地號",
+    "land_area": "6937",
+    "appl_use_area": "6937",
+    "land_attr": "2-租用",
+    "curr_sttn": "1-施工中",
+    "position": {
+        "x": 24.52035,
+        "y": 120.82494,
+        "coordinates": [
+            24.52035,
+            120.82494
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "6379e2c91cc2653cbdee9d5a"
+    ],
+    "attachments": []
+}

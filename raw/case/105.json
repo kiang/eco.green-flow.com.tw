@@ -1,0 +1,37 @@
+{
+    "id": 105,
+    "no": 104,
+    "company": {
+        "unfNo": "54998473",
+        "name": "拓旭能源有限公司",
+        "addr": "屏東縣潮州鎮泗林里開元三巷9之3號1樓",
+        "prn": "林更岳"
+    },
+    "name": "公館鄉五谷岡段1059-5地號太陽光電案場",
+    "addr": "屏東縣潮州鎮泗林里開元三巷9之3號1樓",
+    "eqpm_cap": 0.33,
+    "eqpm_num": 455,
+    "eqpm_cap_tot": 150.15,
+    "township": "公館鄉",
+    "inCity": true,
+    "existedBio": false,
+    "f_land_nbr": "公館鄉五谷岡段1059-5地號",
+    "land_area": "1407",
+    "appl_use_area": "1407",
+    "land_attr": "2-租用",
+    "curr_sttn": "2-營運中",
+    "position": {
+        "x": 24.51683,
+        "y": 120.83034,
+        "coordinates": [
+            24.51683,
+            120.83034
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "6379e5cd1cc2653cbdeeaaf1"
+    ],
+    "attachments": []
+}

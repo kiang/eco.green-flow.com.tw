@@ -1,0 +1,42 @@
+{
+    "id": 138,
+    "no": 136,
+    "company": {
+        "unfNo": "82909304",
+        "name": "恆利瑞能源股份有限公司",
+        "addr": "台北市士林區德行西路37號6樓",
+        "prn": "吳如森"
+    },
+    "name": "三義鄉新雙湖段256、353、254及342地號太陽光電案場",
+    "addr": "台北市士林區福林里11鄰中山北路五段62號",
+    "eqpm_kind": "LONGi LR4-72HBD-445M",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.445,
+    "eqpm_num": 1908,
+    "eqpm_cap_tot": 849.06,
+    "township": "三義鄉",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "三義鄉新雙湖段256、353、254及342地號",
+    "land_area": "6940.9",
+    "use_part": "6-山坡地保育區",
+    "appl_use_area": "6940.9",
+    "land_user_ct": "5-農牧用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "1-施工中",
+    "position": {
+        "x": 24.43048,
+        "y": 120.77387,
+        "coordinates": [
+            24.43048,
+            120.77387
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "652ce4949644780934c09768",
+        "683e564793f3c33afcaecfe8"
+    ],
+    "attachments": []
+}

@@ -1,0 +1,39 @@
+{
+    "id": 143,
+    "no": 141,
+    "company": {
+        "unfNo": "83472238",
+        "name": "恆富能源有限公司",
+        "addr": "新竹市北區北大路201號5樓之5",
+        "prn": "翁林鉅"
+    },
+    "name": "造橋鄉淡文湖段482、482-1、482-2地號太陽光電案場",
+    "addr": "新竹市北區中興里12鄰北大路201號19樓之1",
+    "eqpm_kind": "URE D2K345H7A",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.345,
+    "eqpm_num": 1232,
+    "eqpm_cap_tot": 425.04,
+    "township": "造橋鄉",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "造橋鄉淡文湖段482、482-1、482-2地號",
+    "land_area": "3486",
+    "use_part": "6-山坡地保育區",
+    "appl_use_area": "3486",
+    "land_user_ct": "19-特定目的事業用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "1-施工中",
+    "position": {
+        "x": 24.64038,
+        "y": 120.85131,
+        "coordinates": [
+            24.64038,
+            120.85131
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [],
+    "attachments": []
+}

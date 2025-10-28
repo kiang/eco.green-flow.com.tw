@@ -1,0 +1,36 @@
+{
+    "id": 104,
+    "no": 103,
+    "company": {
+        "unfNo": "42973912",
+        "name": "康信開發有限公司",
+        "addr": "屏東縣竹田鄉鳳明村鳳安路18巷123號1樓",
+        "prn": "林更岳"
+    },
+    "name": "公館鄉五谷岡段1059地號太陽光電案場",
+    "addr": "屏東縣竹田鄉鳳明村鳳安路18巷123號1樓",
+    "eqpm_cap": 0.33,
+    "eqpm_num": 838,
+    "eqpm_cap_tot": 276.54,
+    "township": "公館鄉",
+    "inCity": true,
+    "existedBio": false,
+    "f_land_nbr": "公館鄉五谷岡段1059地號",
+    "land_area": "2311",
+    "appl_use_area": "2311",
+    "land_attr": "2-租用",
+    "position": {
+        "x": 24.5171,
+        "y": 120.83075,
+        "coordinates": [
+            24.5171,
+            120.83075
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "6379e5f81cc2653cbdeeab8a"
+    ],
+    "attachments": []
+}

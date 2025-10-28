@@ -1,0 +1,42 @@
+{
+    "id": 144,
+    "no": 142,
+    "company": {
+        "unfNo": "24838112",
+        "name": "陽光綠能股份有限公司",
+        "addr": "台中市南屯區精科中路22號2樓",
+        "prn": "許俊吉"
+    },
+    "name": "造橋鄉新潭內段455、467、468及469地號太陽光電案場",
+    "addr": "台中市南屯區精科中路22號2樓",
+    "eqpm_kind": "WST-585NGX72-A7",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.585,
+    "eqpm_num": 2136,
+    "eqpm_cap_tot": 1249.56,
+    "township": "造橋鄉",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "造橋鄉新潭內段455、467、468及469地號",
+    "land_area": "14446.27",
+    "use_part": "6-山坡地保育區",
+    "appl_use_area": "14446.27",
+    "land_user_ct": "5-農牧用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "1-施工中",
+    "position": {
+        "x": 24.648289,
+        "y": 120.836404,
+        "coordinates": [
+            24.648289,
+            120.836404
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "68cbaf6fe72ed9312af60d17",
+        "68cbaf88e72ed9312af60d29"
+    ],
+    "attachments": []
+}

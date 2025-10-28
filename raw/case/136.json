@@ -1,0 +1,42 @@
+{
+    "id": 136,
+    "no": 134,
+    "company": {
+        "unfNo": "53984330",
+        "name": "柏興水電科技有限公司",
+        "addr": "南投縣草屯鎮石川里石川路14之23號2樓",
+        "prn": "洪柏超"
+    },
+    "name": "通霄鎮通平段1057、1057-1地號太陽光電案場",
+    "addr": "南投縣草屯鎮石川里石川路14之23號2樓",
+    "eqpm_kind": "SolarFa SFM7N54BH430TWG\/430W",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.43,
+    "eqpm_num": 846,
+    "eqpm_cap_tot": 363.78,
+    "township": "通霄鎮",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "通霄鎮通平段1057、1057-1地號",
+    "land_area": "2857.78",
+    "use_part": "2-一般農業區",
+    "appl_use_area": "2857.78",
+    "land_user_ct": "5-農牧用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "3-未施工",
+    "position": {
+        "x": 120.68438,
+        "y": 24.50672,
+        "coordinates": [
+            120.68438,
+            24.50672
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "657bf7dd5a7d8d0c4d2b4d9d",
+        "680ed4649311117eaf354ed6"
+    ],
+    "attachments": []
+}

@@ -1,0 +1,41 @@
+{
+    "id": 128,
+    "no": 126,
+    "company": {
+        "unfNo": "45891858",
+        "name": "兆飛鴻有限公司",
+        "addr": "臺南市安平區華平里華平路487號3樓",
+        "prn": "杜鎧兆"
+    },
+    "name": "造橋鄉北豐湖段226、227、228地號太陽光電案場",
+    "addr": "台南市安平區健康三街140號5樓之一",
+    "eqpm_kind": "高效能0.35kW模組",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.35,
+    "eqpm_num": 954,
+    "eqpm_cap_tot": 333.9,
+    "township": "造橋鄉",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "造橋鄉北豐湖段226、227、228地號",
+    "land_area": "2892.71",
+    "use_part": "6-山坡地保育區",
+    "appl_use_area": "2892.71",
+    "land_user_ct": "5-農牧用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "1-施工中",
+    "position": {
+        "x": 24.61215,
+        "y": 120.837048,
+        "coordinates": [
+            24.61215,
+            120.837048
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "63bfec92c2dae544dd7282c3"
+    ],
+    "attachments": []
+}

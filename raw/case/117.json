@@ -1,0 +1,40 @@
+{
+    "id": 117,
+    "no": 116,
+    "company": {
+        "unfNo": "83539168",
+        "name": "太旭綠能股份有限公司",
+        "addr": "臺北市大安區大安路1段31巷41號1樓",
+        "prn": "鄭旭捷"
+    },
+    "name": "公館鄉麻齊寮段525地號太陽光電案場",
+    "addr": "台北市大安區忠孝東路4段162號5樓之5",
+    "eqpm_kind": "URE D2K340H7A",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.34,
+    "eqpm_num": 496,
+    "eqpm_cap_tot": 168.64,
+    "township": "公館鄉",
+    "inCity": true,
+    "existedBio": false,
+    "f_land_nbr": "公館鄉麻齊寮段525地號",
+    "land_area": "1560",
+    "appl_use_area": "1560",
+    "land_attr": "2-租用",
+    "curr_sttn": "2-營運中",
+    "position": {
+        "x": 24.51474,
+        "y": 120.82656,
+        "coordinates": [
+            24.51474,
+            120.82656
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "6379e2e61cc2653cbdee9dce",
+        "657beeab5a7d8d0c4d2b47ac"
+    ],
+    "attachments": []
+}

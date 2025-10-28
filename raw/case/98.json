@@ -1,0 +1,40 @@
+{
+    "id": 98,
+    "no": 97,
+    "company": {
+        "unfNo": "83539168",
+        "name": "太旭綠能股份有限公司",
+        "addr": "臺北市大安區大安路1段31巷41號1樓",
+        "prn": "鄭旭捷"
+    },
+    "name": "苗栗市福安段916地號太陽光電案場",
+    "addr": "台北市大安區忠孝東路4段162號5樓之5",
+    "eqpm_kind": "CSI CS3W-440MB-AG",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.44,
+    "eqpm_num": 723,
+    "eqpm_cap_tot": 318.12,
+    "township": "苗栗市",
+    "inCity": true,
+    "existedBio": false,
+    "f_land_nbr": "苗栗市福安段916地號",
+    "land_area": "2563.54",
+    "appl_use_area": "2563.54",
+    "land_attr": "2-租用",
+    "curr_sttn": "2-營運中",
+    "position": {
+        "x": 24.58373,
+        "y": 120.82894,
+        "coordinates": [
+            24.58373,
+            120.82894
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "6379e76a1cc2653cbdeeb009",
+        "657bee5a5a7d8d0c4d2b46ee"
+    ],
+    "attachments": []
+}

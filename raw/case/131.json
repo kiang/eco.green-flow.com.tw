@@ -1,0 +1,42 @@
+{
+    "id": 131,
+    "no": 129,
+    "company": {
+        "unfNo": "54737359",
+        "name": "永業能源有限公司",
+        "addr": "新北市新莊區中正路694巷35號8樓",
+        "prn": "曾楹蘇"
+    },
+    "name": "三灣鄉灣銅段643-3地號太陽光電案場",
+    "addr": "新北市新莊區光華里8鄰光華街51號三樓",
+    "eqpm_kind": "Sun Bravo-PM060MW5",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.41,
+    "eqpm_num": 1218,
+    "eqpm_cap_tot": 499.38,
+    "township": "三灣鄉",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "三灣鄉灣銅段643-3地號",
+    "land_area": "4630.07",
+    "use_part": "6-山坡地保育區",
+    "appl_use_area": "4630.07",
+    "land_user_ct": "5-農牧用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "1-施工中",
+    "remark": "112.12.27第一次變更，變更模組型號、片數、總裝置容量由499.62KW調整至499.38KW",
+    "position": {
+        "x": 24.66663,
+        "y": 120.96394,
+        "coordinates": [
+            24.66663,
+            120.96394
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "6401580a58abb06d576d7cc1"
+    ],
+    "attachments": []
+}

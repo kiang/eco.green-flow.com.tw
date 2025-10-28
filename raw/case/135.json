@@ -1,0 +1,40 @@
+{
+    "id": 135,
+    "no": 133,
+    "company": {
+        "unfNo": "45891858",
+        "name": "兆飛鴻有限公司",
+        "addr": "苗栗縣苗栗市民族路101巷20號",
+        "prn": "杜鎧兆"
+    },
+    "name": "三灣鄉南銅鏡段785、786、821地號太陽光電案場",
+    "addr": "台南市安平區健康三街140號5樓之一",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.33,
+    "eqpm_num": 608,
+    "eqpm_cap_tot": 295.68,
+    "township": "三灣鄉",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "三灣鄉南銅鏡段785、786、821地號",
+    "land_area": "3567.61",
+    "use_part": "6-山坡地保育區",
+    "appl_use_area": "3567.61",
+    "land_user_ct": "5-農牧用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "1-施工中",
+    "position": {
+        "x": 24.66673,
+        "y": 120.97435,
+        "coordinates": [
+            24.66673,
+            120.97435
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "657bf2d85a7d8d0c4d2b4cb2"
+    ],
+    "attachments": []
+}

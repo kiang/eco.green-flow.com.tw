@@ -1,0 +1,42 @@
+{
+    "id": 154,
+    "no": 152,
+    "company": {
+        "unfNo": "83483185",
+        "name": "日軒電業股份有限公司",
+        "addr": "南投縣草屯鎮石川里石川路14-25號2樓",
+        "prn": "洪柏松"
+    },
+    "name": "頭份市尖山下段1225地號太陽光電案場",
+    "addr": "南投縣草屯鎮石川里石川路14-25號2樓",
+    "eqpm_kind": "SolarFa SF-M772BH550TW",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.55,
+    "eqpm_num": 181,
+    "eqpm_cap_tot": 99.55,
+    "township": "頭份市",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "頭份市尖山下段1225地號",
+    "land_area": "3807",
+    "use_part": "6-山坡地保育區",
+    "appl_use_area": "942.86",
+    "land_user_ct": "5-農牧用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "3-未施工",
+    "position": {
+        "x": 24.65538,
+        "y": 120.89208,
+        "coordinates": [
+            24.65538,
+            120.89208
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "67c8fa71cf995c516f88c1bd",
+        "67c94cd8cf995c516f88c213"
+    ],
+    "attachments": []
+}

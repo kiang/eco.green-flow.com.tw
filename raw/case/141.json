@@ -1,0 +1,42 @@
+{
+    "id": 141,
+    "no": 139,
+    "company": {
+        "unfNo": "05272925",
+        "name": "中租迪和股份有限公司",
+        "addr": "台北市內湖區瑞光路362號8樓至12樓",
+        "prn": "陳鳳龍"
+    },
+    "name": "三灣鄉北下林坪段817地號太陽光電案場",
+    "addr": "台北市內湖區瑞光路362號8樓至12樓",
+    "eqpm_kind": "JA Solar\/JAM54S30-410",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.41,
+    "eqpm_num": 994,
+    "eqpm_cap_tot": 407.54,
+    "township": "三灣鄉",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "三灣鄉北下林坪段817地號",
+    "land_area": "3541.1",
+    "use_part": "2-一般農業區",
+    "appl_use_area": "3541.1",
+    "land_user_ct": "5-農牧用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "1-施工中",
+    "remark": "",
+    "position": {
+        "x": 120.952,
+        "y": 24.63761,
+        "coordinates": [
+            120.952,
+            24.63761
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "657bf0ba5a7d8d0c4d2b4871"
+    ],
+    "attachments": []
+}

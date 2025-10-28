@@ -1,0 +1,39 @@
+{
+    "id": 142,
+    "no": 140,
+    "company": {
+        "unfNo": "42864689",
+        "name": "育渲投資有限公司",
+        "addr": "台北市文山區木柵路二段109巷100弄50號4樓",
+        "prn": "杜念軒"
+    },
+    "name": "苗栗市聯大段2107地號太陽光電案場",
+    "addr": "台北市文山區木柵路二段109巷100弄50號4樓",
+    "eqpm_kind": "元晶\/TS60-AMH-370 H1",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.37,
+    "eqpm_num": 386,
+    "eqpm_cap_tot": 142.82,
+    "township": "苗栗市",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "苗栗市聯大段2107地號",
+    "land_area": "1748.01",
+    "use_part": "6-山坡地保育區",
+    "appl_use_area": "1748.01",
+    "land_user_ct": "19-特定目的事業用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "1-施工中",
+    "position": {
+        "x": 24.53063,
+        "y": 120.79544,
+        "coordinates": [
+            24.53063,
+            120.79544
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [],
+    "attachments": []
+}

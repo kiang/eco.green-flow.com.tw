@@ -1,0 +1,42 @@
+{
+    "id": 156,
+    "no": 154,
+    "company": {
+        "unfNo": "53998714",
+        "name": "輝宏有限公司",
+        "addr": "南投縣草屯鎮富泰里富林路一段253巷5號2樓",
+        "prn": "周秉陞"
+    },
+    "name": "通霄鎮湖內段693、695地號(重測前內湖段89、90地號)太陽光電案場",
+    "addr": "南投縣草屯鎮富泰里富林路一段253巷5號2樓",
+    "eqpm_kind": "SolarFa SF-M772BH550TW",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.55,
+    "eqpm_num": 181,
+    "eqpm_cap_tot": 99.55,
+    "township": "通霄鎮",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "通霄鎮湖內段693、695地號(重測前內湖段89、90地號)",
+    "land_area": "866.18",
+    "use_part": "2-一般農業區",
+    "appl_use_area": "523.78",
+    "land_user_ct": "5-農牧用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "3-未施工",
+    "position": {
+        "x": 24.49658,
+        "y": 120.71598,
+        "coordinates": [
+            24.49658,
+            120.71598
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "680ed2ec9311117eaf354e89",
+        "680ed2f29311117eaf354ea0"
+    ],
+    "attachments": []
+}

@@ -1,0 +1,41 @@
+{
+    "id": 122,
+    "no": 121,
+    "company": {
+        "unfNo": "24923905",
+        "name": "兆明升股份有限公司",
+        "addr": "彰化縣芳苑鄉漢寶村成功路128號1樓 ",
+        "prn": "杜鎧兆"
+    },
+    "name": "三灣鄉北銅鏡段1021地號太陽光電案場",
+    "addr": "台南市安平區健康三街140號5樓之一",
+    "eqpm_kind": "高效能0.35kW模組",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.35,
+    "eqpm_num": 1068,
+    "eqpm_cap_tot": 373.8,
+    "township": "三灣鄉",
+    "inCity": false,
+    "existedBio": true,
+    "f_land_nbr": "三灣鄉北銅鏡段1021地號",
+    "land_area": "4509.85",
+    "use_part": "2-一般農業區",
+    "appl_use_area": "4509.85",
+    "land_user_ct": "5-農牧用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "1-施工中",
+    "position": {
+        "x": 24.66454,
+        "y": 120.98082,
+        "coordinates": [
+            24.66454,
+            120.98082
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "63bfed3fc2dae544dd728652"
+    ],
+    "attachments": []
+}

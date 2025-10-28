@@ -1,0 +1,39 @@
+{
+    "id": 116,
+    "no": 115,
+    "company": {
+        "unfNo": "83432172",
+        "name": "環台光電股份有限公司",
+        "addr": "台中市大肚區沙田路一段320巷50號",
+        "prn": "李韋德"
+    },
+    "name": "公館鄉五谷岡段972地號太陽光電案場",
+    "addr": "台中市西屯區市政北二路35號十樓之2",
+    "eqpm_kind": "AUO PM060MW6_350",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.35,
+    "eqpm_num": 856,
+    "eqpm_cap_tot": 299.6,
+    "township": "公館鄉",
+    "inCity": true,
+    "existedBio": false,
+    "f_land_nbr": "公館鄉五谷岡段972地號",
+    "land_area": "2930",
+    "appl_use_area": "2930",
+    "land_attr": "2-租用",
+    "curr_sttn": "2-營運中",
+    "position": {
+        "x": 24.52265,
+        "y": 120.82553,
+        "coordinates": [
+            24.52265,
+            120.82553
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "6379e2fc1cc2653cbdee9eb3"
+    ],
+    "attachments": []
+}

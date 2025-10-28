@@ -1,0 +1,40 @@
+{
+    "id": 107,
+    "no": 106,
+    "company": {
+        "unfNo": "83539168",
+        "name": "太旭綠能股份有限公司",
+        "addr": "臺北市大安區大安路1段31巷41號1樓",
+        "prn": "鄭旭捷"
+    },
+    "name": "公館鄉五谷岡段862地號太陽光電案場",
+    "addr": "台北市大安區忠孝東路4段162號5樓之5",
+    "eqpm_kind": "CSI CS3W-440MB-AG",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.44,
+    "eqpm_num": 545,
+    "eqpm_cap_tot": 239.8,
+    "township": "公館鄉",
+    "inCity": true,
+    "existedBio": false,
+    "f_land_nbr": "公館鄉五谷岡段862地號",
+    "land_area": "2201",
+    "appl_use_area": "2201",
+    "land_attr": "2-租用",
+    "curr_sttn": "2-營運中",
+    "position": {
+        "x": 24.52649,
+        "y": 120.82268,
+        "coordinates": [
+            24.52649,
+            120.82268
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "6379e5841cc2653cbdeea96d",
+        "657bf44d5a7d8d0c4d2b4d20"
+    ],
+    "attachments": []
+}

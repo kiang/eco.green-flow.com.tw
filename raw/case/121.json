@@ -1,0 +1,41 @@
+{
+    "id": 121,
+    "no": 120,
+    "company": {
+        "unfNo": "45891858",
+        "name": "兆飛鴻有限公司",
+        "addr": "台南市安平區",
+        "prn": "杜鎧兆"
+    },
+    "name": "三灣鄉南銅鏡段856、860地號太陽光電案場",
+    "addr": "台南市安平區健康三街140號5樓之一",
+    "eqpm_kind": "0.31kW模組",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.31,
+    "eqpm_num": 721,
+    "eqpm_cap_tot": 223.51,
+    "township": "三灣鄉",
+    "inCity": false,
+    "existedBio": true,
+    "f_land_nbr": "三灣鄉南銅鏡段856、860地號",
+    "land_area": "2124",
+    "use_part": "6-山坡地保育區",
+    "appl_use_area": "2124",
+    "land_user_ct": "5-農牧用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "1-施工中",
+    "position": {
+        "x": 24.665202,
+        "y": 120.973052,
+        "coordinates": [
+            24.665202,
+            120.973052
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "63bfed5dc2dae544dd728765"
+    ],
+    "attachments": []
+}

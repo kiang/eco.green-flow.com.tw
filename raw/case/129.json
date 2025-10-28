@@ -1,0 +1,41 @@
+{
+    "id": 129,
+    "no": 127,
+    "company": {
+        "unfNo": "85058328",
+        "name": "智慧昀股份有限公司",
+        "addr": "台中市南屯區保安7街30號",
+        "prn": "許俊吉"
+    },
+    "name": "後龍鎮灣瓦段439-3、436-5、436-2地號太陽光電案場",
+    "addr": "台中市南屯區保安7街30號",
+    "eqpm_kind": "URE D2K340H7A",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.34,
+    "eqpm_num": 2940,
+    "eqpm_cap_tot": 999.6,
+    "township": "後龍鎮",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "後龍灣瓦439-3、436-5、436-2地號",
+    "land_area": "10847",
+    "use_part": "6-山坡地保育區",
+    "appl_use_area": "10847",
+    "land_user_ct": "5-農牧用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "1-施工中",
+    "position": {
+        "x": 24.57978,
+        "y": 120.74709,
+        "coordinates": [
+            24.57978,
+            120.74709
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "63bfec70c2dae544dd728121"
+    ],
+    "attachments": []
+}

@@ -1,0 +1,41 @@
+{
+    "id": 132,
+    "no": 130,
+    "company": {
+        "unfNo": "83734514",
+        "name": "汎德能源有限公司",
+        "addr": "臺中市西區民龍里臺灣大道二段285號27樓",
+        "prn": "林芯羽"
+    },
+    "name": "南庄鄉四灣段173、174地號太陽光電案場",
+    "addr": "台中市中西區大業路32號5樓之1",
+    "eqpm_kind": "Sun Bravo-PM060MW6",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.355,
+    "eqpm_num": 934,
+    "eqpm_cap_tot": 331.57,
+    "township": "南庄鄉",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "南庄鄉四灣段173、174地號",
+    "land_area": "3333",
+    "use_part": "6-山坡地保育區",
+    "appl_use_area": "3333",
+    "land_user_ct": "5-農牧用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "1-施工中",
+    "position": {
+        "x": 24.631916,
+        "y": 120.989969,
+        "coordinates": [
+            24.631916,
+            120.989969
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "6401582958abb06d576d7d57"
+    ],
+    "attachments": []
+}

@@ -1,0 +1,41 @@
+{
+    "id": 146,
+    "no": 144,
+    "company": {
+        "unfNo": "45880711",
+        "name": "君昊能源科技有限公司",
+        "addr": "台中市南屯區精科六路1號",
+        "prn": "陳逸群"
+    },
+    "name": "頭份市興埔段190、190-4、319-2、319-4、319-5、319-8地號太陽光電案場",
+    "addr": "台中市北屯區大德里19鄰平德路41巷23弄3號",
+    "eqpm_kind": "BISTAR TP8F60M-MW",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.6,
+    "eqpm_num": 3276,
+    "eqpm_cap_tot": 1965.6,
+    "township": "頭份市",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "頭份市興埔段190、190-4、319-2、319-4、319-5、319-8地號",
+    "land_area": "17497.39",
+    "use_part": "6-山坡地保育區",
+    "appl_use_area": "17497.39",
+    "land_user_ct": "19-特定目的事業用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "1-施工中",
+    "position": {
+        "x": 24.70933,
+        "y": 120.93782,
+        "coordinates": [
+            24.70933,
+            120.93782
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "65f006c3e7186c1d13ecabdc"
+    ],
+    "attachments": []
+}

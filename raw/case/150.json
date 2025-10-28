@@ -1,0 +1,41 @@
+{
+    "id": 150,
+    "no": 148,
+    "company": {
+        "unfNo": "68693009",
+        "name": "日辰光電股份有限公司",
+        "addr": "南投縣草屯鎮石川里石川路14-25號2樓",
+        "prn": "洪柏松"
+    },
+    "name": "三灣鄉大坪林段16-3、16-5及360地號太陽光電案場",
+    "addr": "南投縣草屯鎮石川里石川路14-25號2樓",
+    "eqpm_kind": "JAM72D40-580",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.58,
+    "eqpm_num": 690,
+    "eqpm_cap_tot": 400.2,
+    "township": "三灣鄉",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "三灣鄉大坪林段16-3、16-5及360地號",
+    "land_area": "3484",
+    "use_part": "6-山坡地保育區",
+    "appl_use_area": "3484",
+    "land_user_ct": "5-農牧用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "3-未施工",
+    "position": {
+        "x": 24.62634,
+        "y": 120.90303,
+        "coordinates": [
+            24.62634,
+            120.90303
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "66d5718b8e87160789629c6d"
+    ],
+    "attachments": []
+}

@@ -1,0 +1,39 @@
+{
+    "id": 96,
+    "no": 95,
+    "company": {
+        "unfNo": "05072925",
+        "name": "中租迪和股份有限公司",
+        "addr": "台北市內湖區瑞光路362號8樓至12樓",
+        "prn": "陳鳳龍"
+    },
+    "name": "後龍鎮新港段埔頂小段1236地號太陽光電案場",
+    "addr": "台北市內湖區瑞光路362號",
+    "eqpm_kind": "Sun Bravo-PM060MW6 350w",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.35,
+    "eqpm_num": 822,
+    "eqpm_cap_tot": 287.7,
+    "township": "後龍鎮",
+    "inCity": true,
+    "existedBio": false,
+    "f_land_nbr": "後龍鎮新港段埔頂小段1236地號",
+    "land_area": "2487",
+    "appl_use_area": "2487",
+    "land_attr": "2-租用",
+    "curr_sttn": "2-營運中",
+    "position": {
+        "x": 24.6173,
+        "y": 120.82129,
+        "coordinates": [
+            24.6173,
+            120.82129
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "6379e7ad1cc2653cbdeeb2a6"
+    ],
+    "attachments": []
+}

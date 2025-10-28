@@ -1,0 +1,42 @@
+{
+    "id": 130,
+    "no": 128,
+    "company": {
+        "unfNo": "16887406",
+        "name": "賀喜能源股份有限公司",
+        "addr": "苗栗縣頭份市工業路101號",
+        "prn": "陳桂芳"
+    },
+    "name": "公館鄉大坑段7-3、7-8、13、14、15、16-2地號太陽光電案場",
+    "addr": "新竹市香山區香村里17鄰麗山街9巷21號",
+    "eqpm_kind": "TS60-6MH-345 H1",
+    "eqpm_use": "單晶矽",
+    "eqpm_cap": 0.345,
+    "eqpm_num": 2486,
+    "eqpm_cap_tot": 857.67,
+    "township": "公館鄉",
+    "inCity": false,
+    "existedBio": false,
+    "f_land_nbr": "公館鄉大坑段7-3、7-8、13、14、15、16-2地號",
+    "land_area": "9516",
+    "use_part": "6-山坡地保育區",
+    "appl_use_area": "9516",
+    "land_user_ct": "19-特定目的事業用地",
+    "land_attr": "2-租用",
+    "curr_sttn": "2-營運中",
+    "position": {
+        "x": 24.50774,
+        "y": 120.83842,
+        "coordinates": [
+            24.50774,
+            120.83842
+        ],
+        "type": "Point"
+    },
+    "visitPhotos": [],
+    "plans": [
+        "640157eb58abb06d576d7b8d",
+        "65c0767a78d4417b71a10468"
+    ],
+    "attachments": []
+}
